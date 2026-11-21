@@ -1,0 +1,189 @@
+/* CE Cloud Platform — Starlight Theme Customization
+ * Matches the visual language of ce-cloud-aboutpage:
+ * crisp white surfaces, #111827 ink, #f6871f orange accent, subtle dot-matrix & ambient glow.
+ */
+
+:root {
+  --sl-font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --sl-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+
+  /* Brand orange palette (Dark mode defaults) */
+  --sl-color-accent-low: #3a1d06;
+  --sl-color-accent: #f6871f;
+  --sl-color-accent-high: #fed7aa;
+
+  --sl-color-white: #f9fafb;
+  --sl-color-gray-1: #e5e7eb;
+  --sl-color-gray-2: #9ca3af;
+  --sl-color-gray-3: #6b7280;
+  --sl-color-gray-4: #374151;
+  --sl-color-gray-5: #1f2937;
+  --sl-color-gray-6: #111827;
+  --sl-color-black: #0b0f17;
+}
+
+:root[data-theme='light'] {
+  /* Brand orange palette (Light mode — primary ref. site aesthetic) */
+  --sl-color-accent-low: #fff7ed;
+  --sl-color-accent: #f6871f;
+  --sl-color-accent-high: #9a3412;
+
+  --sl-color-white: #111827;
+  --sl-color-gray-1: #1f2937;
+  --sl-color-gray-2: #374151;
+  --sl-color-gray-3: #4b5563;
+  --sl-color-gray-4: #6b7280;
+  --sl-color-gray-5: #e5e7eb;
+  --sl-color-gray-6: #f9fafb;
+  --sl-color-gray-7: #ffffff;
+  --sl-color-black: #ffffff;
+
+  --sl-color-bg: #ffffff;
+  --sl-color-bg-nav: rgba(255, 255, 255, 0.88);
+  --sl-color-bg-sidebar: #f9fafb;
+  --sl-color-bg-inline-code: #f3f4f6;
+  --sl-color-hairline-light: #f3f4f6;
+  --sl-color-hairline: #e5e7eb;
+  --sl-color-text: #111827;
+  --sl-color-text-accent: #ea580c;
+}
+
+/* Crisp antialiased typography matching ce-cloud-aboutpage */
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Header glassmorphism */
+header.header {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Site logo sizing in navbar */
+.site-title img {
+  height: 2.25rem;
+  width: auto;
+}
+
+/* Splash / Home page ambient dot-matrix & warm orange glow */
+[data-has-hero] .main-frame {
+  position: relative;
+}
+
+[data-has-hero] .hero {
+  position: relative;
+}
+
+[data-has-hero] .page {
+  background-image:
+    radial-gradient(circle at 50% 18%, rgba(246, 135, 31, 0.11) 0%, rgba(246, 135, 31, 0.02) 38%, transparent 65%),
+    radial-gradient(circle at 24% 28%, rgba(56, 189, 248, 0.05) 0%, transparent 50%),
+    radial-gradient(#cbd5e1 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 28px 28px;
+  background-position: 0 0, 0 0, 0 0;
+}
+
+:root:not([data-theme='light']) [data-has-hero] .page {
+  background-image:
+    radial-gradient(circle at 50% 18%, rgba(246, 135, 31, 0.12) 0%, rgba(246, 135, 31, 0.02) 40%, transparent 68%),
+    radial-gradient(circle at 24% 28%, rgba(56, 189, 248, 0.06) 0%, transparent 50%),
+    radial-gradient(rgba(148, 163, 184, 0.18) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 28px 28px;
+}
+
+/* Hero typography & CTA styling */
+.hero h1 {
+  letter-spacing: -0.03em;
+  line-height: 1.06;
+  font-weight: 600;
+}
+
+.hero .tagline {
+  color: var(--sl-color-gray-3);
+  line-height: 1.6;
+}
+
+:root[data-theme='light'] .sl-link-button.primary {
+  background-color: #f6871f;
+  border-color: #f6871f;
+  color: #ffffff;
+}
+
+:root[data-theme='light'] .sl-link-button.primary:hover {
+  background-color: #ea580c;
+  border-color: #ea580c;
+}
+
+:root[data-theme='light'] .sl-link-button.secondary {
+  border-color: #e5e7eb;
+  color: #111827;
+}
+
+:root[data-theme='light'] .sl-link-button.secondary:hover {
+  border-color: #f6871f;
+  color: #ea580c;
+}
+
+/* Section headings */
+.sl-markdown-content h2 {
+  letter-spacing: -0.025em;
+  font-weight: 600;
+}
+
+/* Cards matching clean ce-cloud-aboutpage aesthetic */
+.card {
+  border-radius: 0.875rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+:root[data-theme='light'] .card {
+  background-color: #ffffff;
+  border-color: #e5e7eb;
+  box-shadow: 0 1px 2px rgba(17, 24, 39, 0.04);
+}
+
+:root[data-theme='light'] .card:hover {
+  border-color: #fdba74;
+  box-shadow: 0 8px 24px -8px rgba(246, 135, 31, 0.16);
+}
+
+/* Cluster stats strip on home page */
+.ce-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  padding: 2rem 0;
+  margin: 1rem 0 2.5rem;
+  border-top: 1px solid var(--sl-color-hairline-light);
+  border-bottom: 1px solid var(--sl-color-hairline-light);
+}
+
+@media (min-width: 768px) {
+  .ce-stats-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2rem;
+  }
+}
+
+.ce-stat-value {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  color: var(--sl-color-white);
+}
+
+.ce-stat-label {
+  margin-top: 0.35rem;
+  font-size: 0.875rem;
+  color: var(--sl-color-gray-3);
+}
+
+.ce-eyebrow {
+  font-family: var(--sl-font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--sl-color-accent);
+}

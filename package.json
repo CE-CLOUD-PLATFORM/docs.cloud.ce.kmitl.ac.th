@@ -10,8 +10,21 @@
     "astro": "astro"
   },
   "dependencies": {
+    "@astrojs/react": "^7.1.9",
     "@astrojs/starlight": "^0.43.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
     "astro": "^7.3.6",
-    "sharp": "^0.35.3"
+    "gsap": "^3.15.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.3",
+    "tailwindcss": "^4.3.5",
+    "three": "^0.187.0"
+  },
+  "overrides": {
+    "@astrojs/compiler-rs": "0.5.2"
   }
 }

@@ -38,11 +38,27 @@ All commands are run from the root of the project, from a terminal:
 | Command                   | Action                                           |
 | :------------------------ | :----------------------------------------------- |
 | `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
+| `npm run dev -- --background` | Starts local dev server at `localhost:4321` in the background      |
 | `npm run build`           | Build your production site to `./dist/`          |
 | `npm run preview`         | Preview your build locally, before deploying     |
 | `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
 | `npm run astro -- --help` | Get help using the Astro CLI                     |
+
+## Compiler compatibility
+
+`package.json` overrides `@astrojs/compiler-rs` to `0.5.2`. The `0.5.3`
+Linux x64 native compiler crashes with `Illegal instruction` on this project's
+Xeon E5-2650 v2 host, including when imported without starting Astro. Version
+`0.5.2` starts successfully on this host. Keep the override until a newer compiler
+has been verified here.
+
+Manage the background dev server with:
+
+```sh
+npm run astro -- dev status
+npm run astro -- dev logs
+npm run astro -- dev stop
+```
 
 ## 👀 Want to learn more?
 
