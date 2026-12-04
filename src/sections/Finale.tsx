@@ -40,6 +40,9 @@ const BuiltByPerson: React.FC<{ person: BuiltByEntry }> = ({ person }) => {
 
 export const Finale: React.FC = () => {
   const sectionRef = useRef<HTMLElement | null>(null);
+  const [shouldMountRack, setShouldMountRack] = useState<boolean>(
+    () => typeof IntersectionObserver === 'undefined'
+  );
   const stateRef = useRef<StageState>({
     ...createStageState(),
     build: 1,
@@ -48,14 +51,30 @@ export const Finale: React.FC = () => {
     camRadius: 13.4,
     camTargetY: -0.1,
     networkWiring: 1,
-    doorClose: 1,
+    doorClose: 0,
   });
+
+  useEffect(() => {
+    const section = sectionRef.current;
+    if (!section || shouldMountRack || typeof IntersectionObserver === 'undefined') return;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setShouldMountRack(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: '600px' }
+    );
+    observer.observe(section);
+    return () => observer.disconnect();
+  }, [shouldMountRack]);
 
   useEffect(() => {
     const section = sectionRef.current;
     if (!section || typeof window === 'undefined' || !window.matchMedia) return;
 
-    const mm = gsap.matchMedia();
+    const mm = gsap.matchMedia(section);
 
     mm.add('(prefers-reduced-motion: no-preference)', () => {
       gsap.to('.finale-glow-warm', {
@@ -100,7 +119,7 @@ export const Finale: React.FC = () => {
       state.camRadius = 13.8;
       state.camTargetY = -0.1;
       state.networkWiring = 1;
-      state.doorClose = 0.02;
+      state.doorClose = 0;
 
       const logoRing = section.querySelector<SVGPathElement>('.logo-ring');
       const logoCore = section.querySelector<SVGPathElement>('.logo-core');
@@ -116,11 +135,8 @@ export const Finale: React.FC = () => {
       const tl = gsap.timeline({
         scrollTrigger: {
           trigger: section,
-          start: 'top top',
-          end: '+=150%',
-          pin: true,
-          scrub: 0.9,
-          anticipatePin: 1,
+          start: 'top 78%',
+          toggleActions: 'play none none none',
         },
       });
 
@@ -128,26 +144,33 @@ export const Finale: React.FC = () => {
         autoAlpha: 1,
         scale: 1,
         rotation: 0,
-        duration: 0.7,
+        duration: 0.5,
         ease: 'power2.out',
       })
-        .to(logoCore, { autoAlpha: 1, scale: 1, duration: 0.45, ease: 'back.out(1.6)' }, '<0.15')
+        .to(logoCore, { autoAlpha: 1, scale: 1, duration: 0.35, ease: 'back.out(1.6)' }, '<0.1')
         .to(
           logoLetters,
-          { autoAlpha: 1, y: 0, stagger: 0.035, duration: 0.45, ease: 'power2.out' },
-          '<0.15'
+          { autoAlpha: 1, y: 0, stagger: 0.025, duration: 0.35, ease: 'power2.out' },
+          '<0.1'
         )
-        .to('.finale-sub', { autoAlpha: 1, y: 0, duration: 0.45, ease: 'power2.out' }, '<0.15')
+        .to('.finale-sub', { autoAlpha: 1, y: 0, duration: 0.35, ease: 'power2.out' }, '<0.1')
         .to(
           state,
-          { doorClose: 1, camTheta: 0.28, camRadius: 13.2, duration: 1.4, ease: 'power1.inOut' },
-          0.1
+          { camTheta: 0.28, camPhi: 1.48, camRadius: 13.2, camTargetY: -0.1, duration: 1.1, ease: 'sine.inOut' },
+          0
         )
         .to(
           creditNodes,
-          { autoAlpha: 1, y: 0, stagger: 0.08, duration: 0.5, ease: 'power2.out' },
-          0.35
+          { autoAlpha: 1, y: 0, stagger: 0.06, duration: 0.4, ease: 'power2.out' },
+          0.15
         );
+
+      return () => {
+        Object.assign(state, createStageState(), {
+          build: 1, networkWiring: 1, doorClose: 0,
+          camTheta: 0.3, camPhi: 1.48, camRadius: 13.4, camTargetY: -0.1,
+        });
+      };
     });
 
     return () => {
@@ -258,22 +281,30 @@ export const Finale: React.FC = () => {
             </div>
           </div>
 
-          {/* Center 3D Rack with Closing Front & Rear Doors */}
+          {/* Center 3D Rack with Open Front & Rear Doors */}
           <div className="md:col-span-6 h-[340px] sm:h-[400px] md:h-[460px] lg:h-full lg:max-h-[540px] w-full order-1 md:order-2 flex flex-col">
             <div className="flex-1 min-h-0">
-              <Suspense
-                fallback={
-                  <div className="flex h-full w-full items-center justify-center bg-transparent text-sm text-gray-400">
-                    Loading 3D rack...
-                  </div>
-                }
-              >
-                <LazyRackViewer3D
-                  stateRef={stateRef}
-                  allowDoorToggle={true}
-                  transparentBackground={true}
-                />
-              </Suspense>
+              {shouldMountRack ? (
+                <Suspense
+                  fallback={
+                    <div className="flex h-full w-full items-center justify-center bg-transparent text-sm text-gray-400">
+                      Loading 3D rack...
+                    </div>
+                  }
+                >
+                  <LazyRackViewer3D
+                    stateRef={stateRef}
+                    allowDoorToggle={true}
+                    defaultDoorsOpen={true}
+                    enableInspectControls={true}
+                    transparentBackground={true}
+                  />
+                </Suspense>
+              ) : (
+                <div className="flex h-full w-full items-center justify-center bg-transparent text-sm text-gray-400">
+                  Loading 3D rack...
+                </div>
+              )}
             </div>
           </div>
 

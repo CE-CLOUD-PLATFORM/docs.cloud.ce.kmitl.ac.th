@@ -9,28 +9,37 @@ export const Numbers: React.FC = () => {
     const section = sectionRef.current;
     if (!section || typeof window === 'undefined' || !window.matchMedia) return;
 
-    const mm = gsap.matchMedia();
+    const mm = gsap.matchMedia(section);
     mm.add('(prefers-reduced-motion: no-preference)', () => {
+      const cards = gsap.utils.toArray<HTMLElement>('.stat-card', section);
+      const tl = gsap.timeline({
+        scrollTrigger: {
+          trigger: section,
+          start: 'top 82%',
+          toggleActions: 'play none none none',
+        },
+      });
+      tl.fromTo(cards, { autoAlpha: 0, y: 20 }, {
+        autoAlpha: 1, y: 0, duration: 0.75, stagger: 0.12, ease: 'power2.out',
+      }, 0);
       const counters = gsap.utils.toArray<HTMLElement>('.stat-number', section);
-      counters.forEach((el) => {
+      const originalText = counters.map((el) => el.textContent);
+      counters.forEach((el, index) => {
         const target = Number(el.dataset.target ?? '0');
         const suffix = el.dataset.suffix ?? '';
+        const decimals = Number.isInteger(target) ? 0 : 1;
         const obj = { val: 0 };
-        gsap.to(obj, {
+        tl.to(obj, {
           val: target,
-          duration: 1.2,
+          duration: 1.4,
           ease: 'power2.out',
-          snap: { val: 1 },
-          scrollTrigger: {
-            trigger: section,
-            start: 'top 80%',
-            toggleActions: 'play none none none',
-          },
           onUpdate: () => {
-            el.textContent = `${Math.round(obj.val)}${suffix}`;
+            el.textContent = `${obj.val.toFixed(decimals)}${suffix}`;
           },
-        });
+        }, index * 0.12);
       });
+      // GSAP reverts styles; restore text as well when the motion preference changes.
+      return () => counters.forEach((el, index) => { el.textContent = originalText[index]; });
     });
 
     return () => mm.revert();
@@ -44,7 +53,7 @@ export const Numbers: React.FC = () => {
     >
       <div className="mx-auto max-w-[1040px] grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-10">
         {STATS.map((stat) => (
-          <div key={stat.label} className="space-y-2">
+          <div key={stat.label} className="stat-card space-y-2">
             <div
               className="stat-number text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight text-gray-900"
               data-target={stat.value}

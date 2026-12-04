@@ -6,6 +6,7 @@
 :root {
   --sl-font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
   --sl-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+  --sl-content-width: 62rem;
 
   /* Brand orange palette (Dark mode defaults) */
   --sl-color-accent-low: #3a1d06;
@@ -54,10 +55,74 @@ html {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Header glassmorphism */
+/* Header glassmorphism (translucent navbar with smooth blur) */
 header.header {
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background-color: rgba(11, 15, 23, 0.72);
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  transition: background-color 0.35s ease, border-color 0.35s ease;
+}
+
+:root[data-theme='light'] header.header {
+  background-color: rgba(255, 255, 255, 0.72);
+  border-bottom: 1px solid rgba(17, 24, 39, 0.08);
+}
+
+/* Search bar matching clean rounded pill/box aesthetic, aligned to the right */
+@media (min-width: 50rem) {
+  header.header .header > :nth-child(2) {
+    justify-content: flex-end;
+  }
+
+  site-search {
+    margin-inline-start: auto;
+  }
+}
+
+site-search button[data-open-modal] {
+  border-radius: 0.625rem;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background-color: rgba(255, 255, 255, 0.03);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+site-search button[data-open-modal]:hover {
+  border-color: rgba(255, 255, 255, 0.28);
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+:root[data-theme='light'] site-search button[data-open-modal] {
+  border: 1px solid rgba(17, 24, 39, 0.14);
+  background-color: rgba(17, 24, 39, 0.02);
+}
+
+:root[data-theme='light'] site-search button[data-open-modal]:hover {
+  border-color: rgba(17, 24, 39, 0.28);
+  background-color: rgba(17, 24, 39, 0.05);
+}
+
+/* View Transition & fallback theme switch animation */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 9999;
+}
+
+html.theme-animating,
+html.theme-animating body,
+html.theme-animating .sidebar-pane,
+html.theme-animating .right-sidebar,
+html.theme-animating .pagination-links a {
+  transition: background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease;
 }
 
 /* Site logo sizing in navbar */
@@ -186,4 +251,70 @@ header.header {
   text-transform: uppercase;
   letter-spacing: 0.12em;
   color: var(--sl-color-accent);
+}
+
+/* Bottom Previous / Next pagination cards */
+.pagination-links {
+  gap: 1rem;
+}
+
+.pagination-links a {
+  border-radius: 1rem;
+  padding: 1rem 1.25rem;
+  background-color: rgba(255, 255, 255, 0.02);
+  border-color: var(--sl-color-hairline);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.14);
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.pagination-links a:hover {
+  border-color: var(--sl-color-accent);
+  background-color: rgba(246, 135, 31, 0.06);
+  box-shadow: 0 8px 24px -10px rgba(246, 135, 31, 0.28);
+  transform: translateY(-1px);
+}
+
+.pagination-links .link-title {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.pagination-links svg {
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.pagination-links a:hover svg {
+  color: var(--sl-color-accent);
+}
+
+.pagination-links a[rel='prev']:hover svg {
+  transform: translateX(-3px);
+}
+
+.pagination-links a[rel='next']:hover svg {
+  transform: translateX(3px);
+}
+
+:root[data-theme='light'] .pagination-links a {
+  background-color: #ffffff;
+  border-color: #e5e7eb;
+  box-shadow: 0 1px 3px rgba(17, 24, 39, 0.05);
+}
+
+:root[data-theme='light'] .pagination-links a:hover {
+  border-color: #fdba74;
+  background-color: #fffaf5;
+  box-shadow: 0 8px 24px -8px rgba(246, 135, 31, 0.18);
+}
+
+/* Wider center content & narrower right "On this page" sidebar */
+@media (min-width: 72rem) {
+  [data-has-sidebar][data-has-toc] .right-sidebar-container {
+    width: 15.5rem !important;
+  }
+
+  [data-has-sidebar][data-has-toc] .main-pane {
+    --sl-content-margin-inline: auto;
+    width: calc(100% - 15.5rem) !important;
+  }
 }

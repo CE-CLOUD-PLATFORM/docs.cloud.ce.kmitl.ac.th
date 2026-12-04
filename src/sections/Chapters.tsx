@@ -9,7 +9,7 @@ export const Chapters: React.FC = () => {
     const section = sectionRef.current;
     if (!section || typeof window === 'undefined' || !window.matchMedia) return;
 
-    const mm = gsap.matchMedia();
+    const mm = gsap.matchMedia(section);
     mm.add('(min-width: 768px) and (prefers-reduced-motion: no-preference)', () => {
       const kickers = gsap.utils.toArray<HTMLElement>('.chapter-kicker', section);
       const bodies = gsap.utils.toArray<HTMLElement>('.chapter-body', section);
@@ -19,30 +19,39 @@ export const Chapters: React.FC = () => {
       kickers.slice(1).forEach((el) => gsap.set(el, { autoAlpha: 0, y: 24 }));
       bodies.slice(1).forEach((el) => gsap.set(el, { autoAlpha: 0, y: 36 }));
 
+      const indices = gsap.utils.toArray<HTMLElement>('.chapter-index', section);
+      gsap.set(indices, { color: '#d1d5db' });
+      gsap.set(indices[0], { color: '#111827' });
+      const chapterSpan = 1.5;
+      const totalDuration = CHAPTERS.length * chapterSpan;
       const tl = gsap.timeline({
         scrollTrigger: {
           trigger: section,
           start: 'top top',
-          end: '+=200%',
+          end: '+=260%',
           pin: true,
-          scrub: 0.8,
+          scrub: 1.1,
           anticipatePin: 1,
         },
       });
 
       // Thin vertical progress bar fills across the whole section
-      tl.fromTo('.chapters-progress', { scaleY: 0 }, { scaleY: 1, ease: 'none', duration: 3 }, 0);
+      tl.fromTo('.chapters-progress', { scaleY: 0 }, { scaleY: 1, ease: 'none', duration: totalDuration }, 0);
 
       CHAPTERS.forEach((_, idx) => {
-        const at = idx * 1.1;
+        const at = idx * chapterSpan;
         if (idx > 0) {
-          tl.to(kickers[idx], { autoAlpha: 1, y: 0, duration: 0.4, ease: 'power2.out' }, at)
-            .to(bodies[idx], { autoAlpha: 1, y: 0, duration: 0.4, ease: 'power2.out' }, at);
+          tl.to(indices[idx - 1], { color: '#d1d5db', duration: 0.5 }, at - 0.15)
+            .to(indices[idx], { color: '#111827', duration: 0.5 }, at - 0.15);
+        }
+        if (idx > 0) {
+          tl.to(kickers[idx], { autoAlpha: 1, y: 0, duration: 0.55, ease: 'power2.out' }, at)
+            .to(bodies[idx], { autoAlpha: 1, y: 0, duration: 0.55, ease: 'power2.out' }, at);
         }
         if (idx < CHAPTERS.length - 1) {
-          const outAt = at + 0.7;
-          tl.to(kickers[idx], { autoAlpha: 0, y: -24, duration: 0.35, ease: 'power2.in' }, outAt)
-            .to(bodies[idx], { autoAlpha: 0, y: -32, duration: 0.35, ease: 'power2.in' }, outAt);
+          const outAt = at + 1.13;
+          tl.to(kickers[idx], { autoAlpha: 0, y: -16, duration: 0.35, ease: 'power2.in' }, outAt)
+            .to(bodies[idx], { autoAlpha: 0, y: -20, duration: 0.35, ease: 'power2.in' }, outAt);
         }
       });
     });
@@ -64,6 +73,10 @@ export const Chapters: React.FC = () => {
             className="hidden md:block absolute left-0 top-1/2 -translate-y-1/2 h-48 w-[2px] bg-gray-100"
           >
             <div className="chapters-progress h-full w-full origin-top bg-gray-900" />
+          </div>
+
+          <div className="chapter-indices" aria-hidden="true">
+            {CHAPTERS.map((chapter) => <span className="chapter-index" key={chapter.number}>{chapter.number}</span>)}
           </div>
 
           {/* Chapters: paired kicker + body on mobile, split-column pinned layers on md+ */}

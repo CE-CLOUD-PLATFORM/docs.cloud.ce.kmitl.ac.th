@@ -33,10 +33,10 @@ export interface ThanksEntry {
 }
 
 export const SPECIAL_THANKS: ThanksEntry[] = [
-  { name: 'Sirati Hiranthani', role: 'Active Directory and SSO integration' },
-  { name: 'Nuttakit Limuthairat', role: 'Hardware and Infrastructure Support' },
-  { name: 'คุณแบงค์', role: 'Network Administration Support' },
+  { name: 'Kritsada Lohaamnuay', role: 'Network Administration Support' },
   { name: 'Nattida Nontaboot', role: 'Logo illustration' },
+  { name: 'Nuttakit Limuthairat', role: 'Hardware and Infrastructure Support' },
+  { name: 'Sirati Hiranthani', role: 'Active Directory and SSO integration' },
 ];
 
 export const FELLOWS_THANKS = {

@@ -1,0 +1,4214 @@
+[
+  {
+    "id": "router-sfp28-1",
+    "deviceId": "cecloud-router",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "uplink",
+    "texture": "/textures/cecloud-router-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      39,
+      32,
+      75,
+      52
+    ],
+    "pixel": [
+      57.0,
+      42.0
+    ],
+    "u": 0.0475,
+    "v": 0.6440677966101696,
+    "width": 0.03,
+    "height": 0.1694915254237288
+  },
+  {
+    "id": "router-sfp28-2",
+    "deviceId": "cecloud-router",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "uplink",
+    "texture": "/textures/cecloud-router-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      40,
+      69,
+      77,
+      92
+    ],
+    "pixel": [
+      58.5,
+      80.5
+    ],
+    "u": 0.04875,
+    "v": 0.31779661016949157,
+    "width": 0.030833333333333334,
+    "height": 0.19491525423728814
+  },
+  {
+    "id": "router-sfp-1",
+    "deviceId": "cecloud-router",
+    "face": "front",
+    "kind": "sfp+",
+    "group": "sfp",
+    "texture": "/textures/cecloud-router-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      96,
+      74,
+      130,
+      94
+    ],
+    "pixel": [
+      113.0,
+      84.0
+    ],
+    "u": 0.09416666666666666,
+    "v": 0.288135593220339,
+    "width": 0.028333333333333332,
+    "height": 0.1694915254237288
+  },
+  {
+    "id": "router-sfp-2",
+    "deviceId": "cecloud-router",
+    "face": "front",
+    "kind": "sfp+",
+    "group": "sfp",
+    "texture": "/textures/cecloud-router-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      150,
+      74,
+      185,
+      94
+    ],
+    "pixel": [
+      167.5,
+      84.0
+    ],
+    "u": 0.13958333333333334,
+    "v": 0.288135593220339,
+    "width": 0.029166666666666667,
+    "height": 0.1694915254237288
+  },
+  {
+    "id": "router-sfp-3",
+    "deviceId": "cecloud-router",
+    "face": "front",
+    "kind": "sfp+",
+    "group": "sfp",
+    "texture": "/textures/cecloud-router-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      205,
+      74,
+      239,
+      94
+    ],
+    "pixel": [
+      222.0,
+      84.0
+    ],
+    "u": 0.185,
+    "v": 0.288135593220339,
+    "width": 0.028333333333333332,
+    "height": 0.1694915254237288
+  },
+  {
+    "id": "router-sfp-4",
+    "deviceId": "cecloud-router",
+    "face": "front",
+    "kind": "sfp+",
+    "group": "sfp",
+    "texture": "/textures/cecloud-router-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      259,
+      74,
+      294,
+      94
+    ],
+    "pixel": [
+      276.5,
+      84.0
+    ],
+    "u": 0.23041666666666666,
+    "v": 0.288135593220339,
+    "width": 0.029166666666666667,
+    "height": 0.1694915254237288
+  },
+  {
+    "id": "router-sfp-5",
+    "deviceId": "cecloud-router",
+    "face": "front",
+    "kind": "sfp+",
+    "group": "sfp",
+    "texture": "/textures/cecloud-router-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      313,
+      74,
+      348,
+      94
+    ],
+    "pixel": [
+      330.5,
+      84.0
+    ],
+    "u": 0.27541666666666664,
+    "v": 0.288135593220339,
+    "width": 0.029166666666666667,
+    "height": 0.1694915254237288
+  },
+  {
+    "id": "router-sfp-6",
+    "deviceId": "cecloud-router",
+    "face": "front",
+    "kind": "sfp+",
+    "group": "sfp",
+    "texture": "/textures/cecloud-router-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      368,
+      74,
+      402,
+      94
+    ],
+    "pixel": [
+      385.0,
+      84.0
+    ],
+    "u": 0.32083333333333336,
+    "v": 0.288135593220339,
+    "width": 0.028333333333333332,
+    "height": 0.1694915254237288
+  },
+  {
+    "id": "router-sfp-7",
+    "deviceId": "cecloud-router",
+    "face": "front",
+    "kind": "sfp+",
+    "group": "sfp",
+    "texture": "/textures/cecloud-router-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      422,
+      74,
+      457,
+      94
+    ],
+    "pixel": [
+      439.5,
+      84.0
+    ],
+    "u": 0.36625,
+    "v": 0.288135593220339,
+    "width": 0.029166666666666667,
+    "height": 0.1694915254237288
+  },
+  {
+    "id": "router-sfp-8",
+    "deviceId": "cecloud-router",
+    "face": "front",
+    "kind": "sfp+",
+    "group": "sfp",
+    "texture": "/textures/cecloud-router-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      476,
+      74,
+      511,
+      94
+    ],
+    "pixel": [
+      493.5,
+      84.0
+    ],
+    "u": 0.41125,
+    "v": 0.288135593220339,
+    "width": 0.029166666666666667,
+    "height": 0.1694915254237288
+  },
+  {
+    "id": "router-sfp-9",
+    "deviceId": "cecloud-router",
+    "face": "front",
+    "kind": "sfp+",
+    "group": "sfp",
+    "texture": "/textures/cecloud-router-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      530,
+      74,
+      565,
+      94
+    ],
+    "pixel": [
+      547.5,
+      84.0
+    ],
+    "u": 0.45625,
+    "v": 0.288135593220339,
+    "width": 0.029166666666666667,
+    "height": 0.1694915254237288
+  },
+  {
+    "id": "router-sfp-10",
+    "deviceId": "cecloud-router",
+    "face": "front",
+    "kind": "sfp+",
+    "group": "sfp",
+    "texture": "/textures/cecloud-router-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      584,
+      74,
+      620,
+      94
+    ],
+    "pixel": [
+      602.0,
+      84.0
+    ],
+    "u": 0.5016666666666667,
+    "v": 0.288135593220339,
+    "width": 0.03,
+    "height": 0.1694915254237288
+  },
+  {
+    "id": "router-sfp-11",
+    "deviceId": "cecloud-router",
+    "face": "front",
+    "kind": "sfp+",
+    "group": "sfp",
+    "texture": "/textures/cecloud-router-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      638,
+      74,
+      674,
+      94
+    ],
+    "pixel": [
+      656.0,
+      84.0
+    ],
+    "u": 0.5466666666666666,
+    "v": 0.288135593220339,
+    "width": 0.03,
+    "height": 0.1694915254237288
+  },
+  {
+    "id": "router-sfp-12",
+    "deviceId": "cecloud-router",
+    "face": "front",
+    "kind": "sfp+",
+    "group": "sfp",
+    "texture": "/textures/cecloud-router-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      693,
+      74,
+      728,
+      94
+    ],
+    "pixel": [
+      710.5,
+      84.0
+    ],
+    "u": 0.5920833333333333,
+    "v": 0.288135593220339,
+    "width": 0.029166666666666667,
+    "height": 0.1694915254237288
+  },
+  {
+    "id": "router-mgmt",
+    "deviceId": "cecloud-router",
+    "face": "front",
+    "kind": "rj45",
+    "group": "management",
+    "texture": "/textures/cecloud-router-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      756,
+      70,
+      791,
+      92
+    ],
+    "pixel": [
+      773.5,
+      81.0
+    ],
+    "u": 0.6445833333333333,
+    "v": 0.31355932203389836,
+    "width": 0.029166666666666667,
+    "height": 0.1864406779661017
+  },
+  {
+    "id": "router-console",
+    "deviceId": "cecloud-router",
+    "face": "front",
+    "kind": "rj45",
+    "group": "console",
+    "texture": "/textures/cecloud-router-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      756,
+      34,
+      791,
+      54
+    ],
+    "pixel": [
+      773.5,
+      44.0
+    ],
+    "u": 0.6445833333333333,
+    "v": 0.6271186440677966,
+    "width": 0.029166666666666667,
+    "height": 0.1694915254237288
+  },
+  {
+    "id": "sw03-rj45-1",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      76,
+      78,
+      106,
+      102
+    ],
+    "pixel": [
+      91.0,
+      90.0
+    ],
+    "u": 0.07583333333333334,
+    "v": 0.23728813559322037,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-2",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      76,
+      39,
+      106,
+      63
+    ],
+    "pixel": [
+      91.0,
+      51.0
+    ],
+    "u": 0.07583333333333334,
+    "v": 0.5677966101694916,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-3",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      111,
+      78,
+      141,
+      102
+    ],
+    "pixel": [
+      126.0,
+      90.0
+    ],
+    "u": 0.105,
+    "v": 0.23728813559322037,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-4",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      111,
+      39,
+      141,
+      63
+    ],
+    "pixel": [
+      126.0,
+      51.0
+    ],
+    "u": 0.105,
+    "v": 0.5677966101694916,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-5",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      146,
+      78,
+      176,
+      102
+    ],
+    "pixel": [
+      161.0,
+      90.0
+    ],
+    "u": 0.13416666666666666,
+    "v": 0.23728813559322037,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-6",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      146,
+      39,
+      176,
+      63
+    ],
+    "pixel": [
+      161.0,
+      51.0
+    ],
+    "u": 0.13416666666666666,
+    "v": 0.5677966101694916,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-7",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      181,
+      78,
+      211,
+      102
+    ],
+    "pixel": [
+      196.0,
+      90.0
+    ],
+    "u": 0.16333333333333333,
+    "v": 0.23728813559322037,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-8",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      181,
+      39,
+      211,
+      63
+    ],
+    "pixel": [
+      196.0,
+      51.0
+    ],
+    "u": 0.16333333333333333,
+    "v": 0.5677966101694916,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-9",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      216,
+      78,
+      246,
+      102
+    ],
+    "pixel": [
+      231.0,
+      90.0
+    ],
+    "u": 0.1925,
+    "v": 0.23728813559322037,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-10",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      216,
+      39,
+      246,
+      63
+    ],
+    "pixel": [
+      231.0,
+      51.0
+    ],
+    "u": 0.1925,
+    "v": 0.5677966101694916,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-11",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      251,
+      78,
+      281,
+      102
+    ],
+    "pixel": [
+      266.0,
+      90.0
+    ],
+    "u": 0.22166666666666668,
+    "v": 0.23728813559322037,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-12",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      251,
+      39,
+      281,
+      63
+    ],
+    "pixel": [
+      266.0,
+      51.0
+    ],
+    "u": 0.22166666666666668,
+    "v": 0.5677966101694916,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-13",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      299,
+      78,
+      329,
+      102
+    ],
+    "pixel": [
+      314.0,
+      90.0
+    ],
+    "u": 0.26166666666666666,
+    "v": 0.23728813559322037,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-14",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      299,
+      39,
+      329,
+      63
+    ],
+    "pixel": [
+      314.0,
+      51.0
+    ],
+    "u": 0.26166666666666666,
+    "v": 0.5677966101694916,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-15",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      334,
+      78,
+      364,
+      102
+    ],
+    "pixel": [
+      349.0,
+      90.0
+    ],
+    "u": 0.29083333333333333,
+    "v": 0.23728813559322037,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-16",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      334,
+      39,
+      364,
+      63
+    ],
+    "pixel": [
+      349.0,
+      51.0
+    ],
+    "u": 0.29083333333333333,
+    "v": 0.5677966101694916,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-17",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      369,
+      78,
+      399,
+      102
+    ],
+    "pixel": [
+      384.0,
+      90.0
+    ],
+    "u": 0.32,
+    "v": 0.23728813559322037,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-18",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      369,
+      39,
+      399,
+      63
+    ],
+    "pixel": [
+      384.0,
+      51.0
+    ],
+    "u": 0.32,
+    "v": 0.5677966101694916,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-19",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      404,
+      78,
+      434,
+      102
+    ],
+    "pixel": [
+      419.0,
+      90.0
+    ],
+    "u": 0.3491666666666667,
+    "v": 0.23728813559322037,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-20",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      404,
+      39,
+      434,
+      63
+    ],
+    "pixel": [
+      419.0,
+      51.0
+    ],
+    "u": 0.3491666666666667,
+    "v": 0.5677966101694916,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-21",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      439,
+      78,
+      469,
+      102
+    ],
+    "pixel": [
+      454.0,
+      90.0
+    ],
+    "u": 0.37833333333333335,
+    "v": 0.23728813559322037,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-22",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      439,
+      39,
+      469,
+      63
+    ],
+    "pixel": [
+      454.0,
+      51.0
+    ],
+    "u": 0.37833333333333335,
+    "v": 0.5677966101694916,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-23",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      474,
+      78,
+      504,
+      102
+    ],
+    "pixel": [
+      489.0,
+      90.0
+    ],
+    "u": 0.4075,
+    "v": 0.23728813559322037,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-24",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      474,
+      39,
+      504,
+      63
+    ],
+    "pixel": [
+      489.0,
+      51.0
+    ],
+    "u": 0.4075,
+    "v": 0.5677966101694916,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-25",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "idrac",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      520,
+      78,
+      550,
+      102
+    ],
+    "pixel": [
+      535.0,
+      90.0
+    ],
+    "u": 0.44583333333333336,
+    "v": 0.23728813559322037,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-26",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "idrac",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      520,
+      39,
+      550,
+      63
+    ],
+    "pixel": [
+      535.0,
+      51.0
+    ],
+    "u": 0.44583333333333336,
+    "v": 0.5677966101694916,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-27",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "idrac",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      555,
+      78,
+      585,
+      102
+    ],
+    "pixel": [
+      570.0,
+      90.0
+    ],
+    "u": 0.475,
+    "v": 0.23728813559322037,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-28",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "idrac",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      555,
+      39,
+      585,
+      63
+    ],
+    "pixel": [
+      570.0,
+      51.0
+    ],
+    "u": 0.475,
+    "v": 0.5677966101694916,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-29",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "idrac",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      590,
+      78,
+      620,
+      102
+    ],
+    "pixel": [
+      605.0,
+      90.0
+    ],
+    "u": 0.5041666666666667,
+    "v": 0.23728813559322037,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-30",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "idrac",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      590,
+      39,
+      620,
+      63
+    ],
+    "pixel": [
+      605.0,
+      51.0
+    ],
+    "u": 0.5041666666666667,
+    "v": 0.5677966101694916,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-31",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "idrac",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      625,
+      78,
+      655,
+      102
+    ],
+    "pixel": [
+      640.0,
+      90.0
+    ],
+    "u": 0.5333333333333333,
+    "v": 0.23728813559322037,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-32",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "idrac",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      625,
+      39,
+      655,
+      63
+    ],
+    "pixel": [
+      640.0,
+      51.0
+    ],
+    "u": 0.5333333333333333,
+    "v": 0.5677966101694916,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-33",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "idrac",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      660,
+      78,
+      690,
+      102
+    ],
+    "pixel": [
+      675.0,
+      90.0
+    ],
+    "u": 0.5625,
+    "v": 0.23728813559322037,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-34",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "idrac",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      660,
+      39,
+      690,
+      63
+    ],
+    "pixel": [
+      675.0,
+      51.0
+    ],
+    "u": 0.5625,
+    "v": 0.5677966101694916,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-35",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "idrac",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      695,
+      78,
+      725,
+      102
+    ],
+    "pixel": [
+      710.0,
+      90.0
+    ],
+    "u": 0.5916666666666667,
+    "v": 0.23728813559322037,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-36",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "idrac",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      695,
+      39,
+      725,
+      63
+    ],
+    "pixel": [
+      710.0,
+      51.0
+    ],
+    "u": 0.5916666666666667,
+    "v": 0.5677966101694916,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-37",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "idrac",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      735,
+      78,
+      765,
+      102
+    ],
+    "pixel": [
+      750.0,
+      90.0
+    ],
+    "u": 0.625,
+    "v": 0.23728813559322037,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-38",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "idrac",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      735,
+      39,
+      765,
+      63
+    ],
+    "pixel": [
+      750.0,
+      51.0
+    ],
+    "u": 0.625,
+    "v": 0.5677966101694916,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-39",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "idrac",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      770,
+      78,
+      800,
+      102
+    ],
+    "pixel": [
+      785.0,
+      90.0
+    ],
+    "u": 0.6541666666666667,
+    "v": 0.23728813559322037,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-40",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "idrac",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      770,
+      39,
+      800,
+      63
+    ],
+    "pixel": [
+      785.0,
+      51.0
+    ],
+    "u": 0.6541666666666667,
+    "v": 0.5677966101694916,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-41",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "idrac",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      805,
+      78,
+      835,
+      102
+    ],
+    "pixel": [
+      820.0,
+      90.0
+    ],
+    "u": 0.6833333333333333,
+    "v": 0.23728813559322037,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-42",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "idrac",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      805,
+      39,
+      835,
+      63
+    ],
+    "pixel": [
+      820.0,
+      51.0
+    ],
+    "u": 0.6833333333333333,
+    "v": 0.5677966101694916,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-43",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "idrac",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      840,
+      78,
+      870,
+      102
+    ],
+    "pixel": [
+      855.0,
+      90.0
+    ],
+    "u": 0.7125,
+    "v": 0.23728813559322037,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-44",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "idrac",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      840,
+      39,
+      870,
+      63
+    ],
+    "pixel": [
+      855.0,
+      51.0
+    ],
+    "u": 0.7125,
+    "v": 0.5677966101694916,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-45",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "idrac",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      875,
+      78,
+      905,
+      102
+    ],
+    "pixel": [
+      890.0,
+      90.0
+    ],
+    "u": 0.7416666666666667,
+    "v": 0.23728813559322037,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-46",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "idrac",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      875,
+      39,
+      905,
+      63
+    ],
+    "pixel": [
+      890.0,
+      51.0
+    ],
+    "u": 0.7416666666666667,
+    "v": 0.5677966101694916,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-47",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "idrac",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      910,
+      78,
+      940,
+      102
+    ],
+    "pixel": [
+      925.0,
+      90.0
+    ],
+    "u": 0.7708333333333334,
+    "v": 0.23728813559322037,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-rj45-48",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "rj45",
+    "group": "idrac",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      910,
+      39,
+      940,
+      63
+    ],
+    "pixel": [
+      925.0,
+      51.0
+    ],
+    "u": 0.7708333333333334,
+    "v": 0.5677966101694916,
+    "width": 0.025,
+    "height": 0.2033898305084746
+  },
+  {
+    "id": "sw03-sfp-1",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "sfp+",
+    "group": "uplink",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      954,
+      80,
+      984,
+      102
+    ],
+    "pixel": [
+      969.0,
+      91.0
+    ],
+    "u": 0.8075,
+    "v": 0.22881355932203384,
+    "width": 0.025,
+    "height": 0.1864406779661017
+  },
+  {
+    "id": "sw03-sfp-2",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "sfp+",
+    "group": "uplink",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      954,
+      39,
+      984,
+      61
+    ],
+    "pixel": [
+      969.0,
+      50.0
+    ],
+    "u": 0.8075,
+    "v": 0.576271186440678,
+    "width": 0.025,
+    "height": 0.1864406779661017
+  },
+  {
+    "id": "sw03-sfp-3",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "sfp+",
+    "group": "uplink",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      989,
+      80,
+      1019,
+      102
+    ],
+    "pixel": [
+      1004.0,
+      91.0
+    ],
+    "u": 0.8366666666666667,
+    "v": 0.22881355932203384,
+    "width": 0.025,
+    "height": 0.1864406779661017
+  },
+  {
+    "id": "sw03-sfp-4",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "sfp+",
+    "group": "uplink",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      989,
+      39,
+      1019,
+      61
+    ],
+    "pixel": [
+      1004.0,
+      50.0
+    ],
+    "u": 0.8366666666666667,
+    "v": 0.576271186440678,
+    "width": 0.025,
+    "height": 0.1864406779661017
+  },
+  {
+    "id": "sw03-qsfp-1",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "qsfp28",
+    "group": "stack",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      1037,
+      80,
+      1077,
+      102
+    ],
+    "pixel": [
+      1057.0,
+      91.0
+    ],
+    "u": 0.8808333333333334,
+    "v": 0.22881355932203384,
+    "width": 0.03333333333333333,
+    "height": 0.1864406779661017
+  },
+  {
+    "id": "sw03-qsfp-2",
+    "deviceId": "cecloud-sw-03",
+    "face": "front",
+    "kind": "qsfp28",
+    "group": "stack",
+    "texture": "/textures/cecloud-sw-03-front-mfr.png",
+    "imageSize": [
+      1200,
+      118
+    ],
+    "bounds": [
+      1037,
+      39,
+      1077,
+      61
+    ],
+    "pixel": [
+      1057.0,
+      50.0
+    ],
+    "u": 0.8808333333333334,
+    "v": 0.576271186440678,
+    "width": 0.03333333333333333,
+    "height": 0.1864406779661017
+  },
+  {
+    "id": "sw01-sfp28-1",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      111,
+      28,
+      141,
+      46
+    ],
+    "pixel": [
+      126.0,
+      37.0
+    ],
+    "u": 0.105,
+    "v": 0.6509433962264151,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-sfp28-2",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      111,
+      61,
+      141,
+      79
+    ],
+    "pixel": [
+      126.0,
+      70.0
+    ],
+    "u": 0.105,
+    "v": 0.339622641509434,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-sfp28-3",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      146,
+      28,
+      176,
+      46
+    ],
+    "pixel": [
+      161.0,
+      37.0
+    ],
+    "u": 0.13416666666666666,
+    "v": 0.6509433962264151,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-sfp28-4",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      146,
+      61,
+      176,
+      79
+    ],
+    "pixel": [
+      161.0,
+      70.0
+    ],
+    "u": 0.13416666666666666,
+    "v": 0.339622641509434,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-sfp28-5",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      182,
+      28,
+      212,
+      46
+    ],
+    "pixel": [
+      197.0,
+      37.0
+    ],
+    "u": 0.16416666666666666,
+    "v": 0.6509433962264151,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-sfp28-6",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      182,
+      61,
+      212,
+      79
+    ],
+    "pixel": [
+      197.0,
+      70.0
+    ],
+    "u": 0.16416666666666666,
+    "v": 0.339622641509434,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-sfp28-7",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      217,
+      28,
+      247,
+      46
+    ],
+    "pixel": [
+      232.0,
+      37.0
+    ],
+    "u": 0.19333333333333333,
+    "v": 0.6509433962264151,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-sfp28-8",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      217,
+      61,
+      247,
+      79
+    ],
+    "pixel": [
+      232.0,
+      70.0
+    ],
+    "u": 0.19333333333333333,
+    "v": 0.339622641509434,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-sfp28-9",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      262,
+      28,
+      292,
+      46
+    ],
+    "pixel": [
+      277.0,
+      37.0
+    ],
+    "u": 0.23083333333333333,
+    "v": 0.6509433962264151,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-sfp28-10",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      262,
+      61,
+      292,
+      79
+    ],
+    "pixel": [
+      277.0,
+      70.0
+    ],
+    "u": 0.23083333333333333,
+    "v": 0.339622641509434,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-sfp28-11",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      297,
+      28,
+      327,
+      46
+    ],
+    "pixel": [
+      312.0,
+      37.0
+    ],
+    "u": 0.26,
+    "v": 0.6509433962264151,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-sfp28-12",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      297,
+      61,
+      327,
+      79
+    ],
+    "pixel": [
+      312.0,
+      70.0
+    ],
+    "u": 0.26,
+    "v": 0.339622641509434,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-sfp28-13",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      333,
+      28,
+      363,
+      46
+    ],
+    "pixel": [
+      348.0,
+      37.0
+    ],
+    "u": 0.29,
+    "v": 0.6509433962264151,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-sfp28-14",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      333,
+      61,
+      363,
+      79
+    ],
+    "pixel": [
+      348.0,
+      70.0
+    ],
+    "u": 0.29,
+    "v": 0.339622641509434,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-sfp28-15",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      368,
+      28,
+      398,
+      46
+    ],
+    "pixel": [
+      383.0,
+      37.0
+    ],
+    "u": 0.31916666666666665,
+    "v": 0.6509433962264151,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-sfp28-16",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      368,
+      61,
+      398,
+      79
+    ],
+    "pixel": [
+      383.0,
+      70.0
+    ],
+    "u": 0.31916666666666665,
+    "v": 0.339622641509434,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-sfp28-17",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      413,
+      28,
+      443,
+      46
+    ],
+    "pixel": [
+      428.0,
+      37.0
+    ],
+    "u": 0.3566666666666667,
+    "v": 0.6509433962264151,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-sfp28-18",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      413,
+      61,
+      443,
+      79
+    ],
+    "pixel": [
+      428.0,
+      70.0
+    ],
+    "u": 0.3566666666666667,
+    "v": 0.339622641509434,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-sfp28-19",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      448,
+      28,
+      478,
+      46
+    ],
+    "pixel": [
+      463.0,
+      37.0
+    ],
+    "u": 0.3858333333333333,
+    "v": 0.6509433962264151,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-sfp28-20",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      448,
+      61,
+      478,
+      79
+    ],
+    "pixel": [
+      463.0,
+      70.0
+    ],
+    "u": 0.3858333333333333,
+    "v": 0.339622641509434,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-sfp28-21",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      484,
+      28,
+      514,
+      46
+    ],
+    "pixel": [
+      499.0,
+      37.0
+    ],
+    "u": 0.41583333333333333,
+    "v": 0.6509433962264151,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-sfp28-22",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      484,
+      61,
+      514,
+      79
+    ],
+    "pixel": [
+      499.0,
+      70.0
+    ],
+    "u": 0.41583333333333333,
+    "v": 0.339622641509434,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-sfp28-23",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      519,
+      28,
+      549,
+      46
+    ],
+    "pixel": [
+      534.0,
+      37.0
+    ],
+    "u": 0.445,
+    "v": 0.6509433962264151,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-sfp28-24",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      519,
+      61,
+      549,
+      79
+    ],
+    "pixel": [
+      534.0,
+      70.0
+    ],
+    "u": 0.445,
+    "v": 0.339622641509434,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-qsfp28-1",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "qsfp28",
+    "group": "stack",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      563,
+      28,
+      605,
+      46
+    ],
+    "pixel": [
+      584.0,
+      37.0
+    ],
+    "u": 0.4866666666666667,
+    "v": 0.6509433962264151,
+    "width": 0.035,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-qsfp28-2",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "qsfp28",
+    "group": "stack",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      563,
+      61,
+      605,
+      79
+    ],
+    "pixel": [
+      584.0,
+      70.0
+    ],
+    "u": 0.4866666666666667,
+    "v": 0.339622641509434,
+    "width": 0.035,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-qsfp28-3",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "qsfp28",
+    "group": "stack",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      610,
+      28,
+      652,
+      46
+    ],
+    "pixel": [
+      631.0,
+      37.0
+    ],
+    "u": 0.5258333333333334,
+    "v": 0.6509433962264151,
+    "width": 0.035,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw01-qsfp28-4",
+    "deviceId": "cecloud-sw-01",
+    "face": "front",
+    "kind": "qsfp28",
+    "group": "stack",
+    "texture": "/textures/cecloud-sw-01-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      610,
+      61,
+      652,
+      79
+    ],
+    "pixel": [
+      631.0,
+      70.0
+    ],
+    "u": 0.5258333333333334,
+    "v": 0.339622641509434,
+    "width": 0.035,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-sfp28-1",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      111,
+      28,
+      141,
+      46
+    ],
+    "pixel": [
+      126.0,
+      37.0
+    ],
+    "u": 0.105,
+    "v": 0.6509433962264151,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-sfp28-2",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      111,
+      61,
+      141,
+      79
+    ],
+    "pixel": [
+      126.0,
+      70.0
+    ],
+    "u": 0.105,
+    "v": 0.339622641509434,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-sfp28-3",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      146,
+      28,
+      176,
+      46
+    ],
+    "pixel": [
+      161.0,
+      37.0
+    ],
+    "u": 0.13416666666666666,
+    "v": 0.6509433962264151,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-sfp28-4",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      146,
+      61,
+      176,
+      79
+    ],
+    "pixel": [
+      161.0,
+      70.0
+    ],
+    "u": 0.13416666666666666,
+    "v": 0.339622641509434,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-sfp28-5",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      182,
+      28,
+      212,
+      46
+    ],
+    "pixel": [
+      197.0,
+      37.0
+    ],
+    "u": 0.16416666666666666,
+    "v": 0.6509433962264151,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-sfp28-6",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      182,
+      61,
+      212,
+      79
+    ],
+    "pixel": [
+      197.0,
+      70.0
+    ],
+    "u": 0.16416666666666666,
+    "v": 0.339622641509434,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-sfp28-7",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      217,
+      28,
+      247,
+      46
+    ],
+    "pixel": [
+      232.0,
+      37.0
+    ],
+    "u": 0.19333333333333333,
+    "v": 0.6509433962264151,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-sfp28-8",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      217,
+      61,
+      247,
+      79
+    ],
+    "pixel": [
+      232.0,
+      70.0
+    ],
+    "u": 0.19333333333333333,
+    "v": 0.339622641509434,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-sfp28-9",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      262,
+      28,
+      292,
+      46
+    ],
+    "pixel": [
+      277.0,
+      37.0
+    ],
+    "u": 0.23083333333333333,
+    "v": 0.6509433962264151,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-sfp28-10",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      262,
+      61,
+      292,
+      79
+    ],
+    "pixel": [
+      277.0,
+      70.0
+    ],
+    "u": 0.23083333333333333,
+    "v": 0.339622641509434,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-sfp28-11",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      297,
+      28,
+      327,
+      46
+    ],
+    "pixel": [
+      312.0,
+      37.0
+    ],
+    "u": 0.26,
+    "v": 0.6509433962264151,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-sfp28-12",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      297,
+      61,
+      327,
+      79
+    ],
+    "pixel": [
+      312.0,
+      70.0
+    ],
+    "u": 0.26,
+    "v": 0.339622641509434,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-sfp28-13",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      333,
+      28,
+      363,
+      46
+    ],
+    "pixel": [
+      348.0,
+      37.0
+    ],
+    "u": 0.29,
+    "v": 0.6509433962264151,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-sfp28-14",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      333,
+      61,
+      363,
+      79
+    ],
+    "pixel": [
+      348.0,
+      70.0
+    ],
+    "u": 0.29,
+    "v": 0.339622641509434,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-sfp28-15",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      368,
+      28,
+      398,
+      46
+    ],
+    "pixel": [
+      383.0,
+      37.0
+    ],
+    "u": 0.31916666666666665,
+    "v": 0.6509433962264151,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-sfp28-16",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      368,
+      61,
+      398,
+      79
+    ],
+    "pixel": [
+      383.0,
+      70.0
+    ],
+    "u": 0.31916666666666665,
+    "v": 0.339622641509434,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-sfp28-17",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      413,
+      28,
+      443,
+      46
+    ],
+    "pixel": [
+      428.0,
+      37.0
+    ],
+    "u": 0.3566666666666667,
+    "v": 0.6509433962264151,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-sfp28-18",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      413,
+      61,
+      443,
+      79
+    ],
+    "pixel": [
+      428.0,
+      70.0
+    ],
+    "u": 0.3566666666666667,
+    "v": 0.339622641509434,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-sfp28-19",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      448,
+      28,
+      478,
+      46
+    ],
+    "pixel": [
+      463.0,
+      37.0
+    ],
+    "u": 0.3858333333333333,
+    "v": 0.6509433962264151,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-sfp28-20",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      448,
+      61,
+      478,
+      79
+    ],
+    "pixel": [
+      463.0,
+      70.0
+    ],
+    "u": 0.3858333333333333,
+    "v": 0.339622641509434,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-sfp28-21",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      484,
+      28,
+      514,
+      46
+    ],
+    "pixel": [
+      499.0,
+      37.0
+    ],
+    "u": 0.41583333333333333,
+    "v": 0.6509433962264151,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-sfp28-22",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      484,
+      61,
+      514,
+      79
+    ],
+    "pixel": [
+      499.0,
+      70.0
+    ],
+    "u": 0.41583333333333333,
+    "v": 0.339622641509434,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-sfp28-23",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      519,
+      28,
+      549,
+      46
+    ],
+    "pixel": [
+      534.0,
+      37.0
+    ],
+    "u": 0.445,
+    "v": 0.6509433962264151,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-sfp28-24",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "sfp28",
+    "group": "sfp28",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      519,
+      61,
+      549,
+      79
+    ],
+    "pixel": [
+      534.0,
+      70.0
+    ],
+    "u": 0.445,
+    "v": 0.339622641509434,
+    "width": 0.025,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-qsfp28-1",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "qsfp28",
+    "group": "stack",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      563,
+      28,
+      605,
+      46
+    ],
+    "pixel": [
+      584.0,
+      37.0
+    ],
+    "u": 0.4866666666666667,
+    "v": 0.6509433962264151,
+    "width": 0.035,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-qsfp28-2",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "qsfp28",
+    "group": "stack",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      563,
+      61,
+      605,
+      79
+    ],
+    "pixel": [
+      584.0,
+      70.0
+    ],
+    "u": 0.4866666666666667,
+    "v": 0.339622641509434,
+    "width": 0.035,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-qsfp28-3",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "qsfp28",
+    "group": "stack",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      610,
+      28,
+      652,
+      46
+    ],
+    "pixel": [
+      631.0,
+      37.0
+    ],
+    "u": 0.5258333333333334,
+    "v": 0.6509433962264151,
+    "width": 0.035,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "sw02-qsfp28-4",
+    "deviceId": "cecloud-sw-02",
+    "face": "front",
+    "kind": "qsfp28",
+    "group": "stack",
+    "texture": "/textures/cecloud-sw-02-front.png",
+    "imageSize": [
+      1200,
+      106
+    ],
+    "bounds": [
+      610,
+      61,
+      652,
+      79
+    ],
+    "pixel": [
+      631.0,
+      70.0
+    ],
+    "u": 0.5258333333333334,
+    "v": 0.339622641509434,
+    "width": 0.035,
+    "height": 0.16981132075471697
+  },
+  {
+    "id": "valve-01-oob-1",
+    "deviceId": "valve-01",
+    "face": "rear",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/valve-01-rear.png",
+    "imageSize": [
+      1200,
+      124
+    ],
+    "bounds": [
+      310.0,
+      81.5,
+      350.0,
+      108.5
+    ],
+    "pixel": [
+      330.0,
+      95.0
+    ],
+    "u": 0.275,
+    "v": 0.2338709677419355,
+    "width": 0.03333333333333333,
+    "height": 0.21774193548387097
+  },
+  {
+    "id": "valve-01-oob-2",
+    "deviceId": "valve-01",
+    "face": "rear",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/valve-01-rear.png",
+    "imageSize": [
+      1200,
+      124
+    ],
+    "bounds": [
+      373.0,
+      81.5,
+      413.0,
+      108.5
+    ],
+    "pixel": [
+      393.0,
+      95.0
+    ],
+    "u": 0.3275,
+    "v": 0.2338709677419355,
+    "width": 0.03333333333333333,
+    "height": 0.21774193548387097
+  },
+  {
+    "id": "valve-01-idrac",
+    "deviceId": "valve-01",
+    "face": "rear",
+    "kind": "idrac",
+    "group": "idrac",
+    "texture": "/textures/valve-01-rear.png",
+    "imageSize": [
+      1200,
+      124
+    ],
+    "bounds": [
+      741.0,
+      80.5,
+      781.0,
+      107.5
+    ],
+    "pixel": [
+      761.0,
+      94.0
+    ],
+    "u": 0.6341666666666667,
+    "v": 0.24193548387096775,
+    "width": 0.03333333333333333,
+    "height": 0.21774193548387097
+  },
+  {
+    "id": "valve-01-broadcom-1",
+    "deviceId": "valve-01",
+    "face": "rear",
+    "kind": "sfp28",
+    "group": "broadcom",
+    "texture": "/textures/valve-01-rear.png",
+    "imageSize": [
+      1200,
+      124
+    ],
+    "bounds": [
+      501.0,
+      81.5,
+      537.0,
+      102.5
+    ],
+    "pixel": [
+      519.0,
+      92.0
+    ],
+    "u": 0.4325,
+    "v": 0.25806451612903225,
+    "width": 0.03,
+    "height": 0.1693548387096774
+  },
+  {
+    "id": "valve-01-broadcom-2",
+    "deviceId": "valve-01",
+    "face": "rear",
+    "kind": "sfp28",
+    "group": "broadcom",
+    "texture": "/textures/valve-01-rear.png",
+    "imageSize": [
+      1200,
+      124
+    ],
+    "bounds": [
+      578.0,
+      81.5,
+      614.0,
+      102.5
+    ],
+    "pixel": [
+      596.0,
+      92.0
+    ],
+    "u": 0.49666666666666665,
+    "v": 0.25806451612903225,
+    "width": 0.03,
+    "height": 0.1693548387096774
+  },
+  {
+    "id": "valve-01-mellanox-1",
+    "deviceId": "valve-01",
+    "face": "rear",
+    "kind": "sfp28",
+    "group": "mellanox",
+    "texture": "/textures/valve-01-rear.png",
+    "imageSize": [
+      1200,
+      124
+    ],
+    "bounds": [
+      805.0,
+      29.5,
+      841.0,
+      50.5
+    ],
+    "pixel": [
+      823.0,
+      40.0
+    ],
+    "u": 0.6858333333333333,
+    "v": 0.6774193548387097,
+    "width": 0.03,
+    "height": 0.1693548387096774
+  },
+  {
+    "id": "valve-01-mellanox-2",
+    "deviceId": "valve-01",
+    "face": "rear",
+    "kind": "sfp28",
+    "group": "mellanox",
+    "texture": "/textures/valve-01-rear.png",
+    "imageSize": [
+      1200,
+      124
+    ],
+    "bounds": [
+      867.0,
+      29.5,
+      903.0,
+      50.5
+    ],
+    "pixel": [
+      885.0,
+      40.0
+    ],
+    "u": 0.7375,
+    "v": 0.6774193548387097,
+    "width": 0.03,
+    "height": 0.1693548387096774
+  },
+  {
+    "id": "vapor-01-oob-1",
+    "deviceId": "vapor-01",
+    "face": "rear",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/vapor-01-rear.png",
+    "imageSize": [
+      1200,
+      248
+    ],
+    "bounds": [
+      310.0,
+      204.5,
+      350.0,
+      231.5
+    ],
+    "pixel": [
+      330.0,
+      218.0
+    ],
+    "u": 0.275,
+    "v": 0.12096774193548387,
+    "width": 0.03333333333333333,
+    "height": 0.10887096774193548
+  },
+  {
+    "id": "vapor-01-oob-2",
+    "deviceId": "vapor-01",
+    "face": "rear",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/vapor-01-rear.png",
+    "imageSize": [
+      1200,
+      248
+    ],
+    "bounds": [
+      373.0,
+      204.5,
+      413.0,
+      231.5
+    ],
+    "pixel": [
+      393.0,
+      218.0
+    ],
+    "u": 0.3275,
+    "v": 0.12096774193548387,
+    "width": 0.03333333333333333,
+    "height": 0.10887096774193548
+  },
+  {
+    "id": "vapor-01-idrac",
+    "deviceId": "vapor-01",
+    "face": "rear",
+    "kind": "idrac",
+    "group": "idrac",
+    "texture": "/textures/vapor-01-rear.png",
+    "imageSize": [
+      1200,
+      248
+    ],
+    "bounds": [
+      741.0,
+      204.5,
+      781.0,
+      231.5
+    ],
+    "pixel": [
+      761.0,
+      218.0
+    ],
+    "u": 0.6341666666666667,
+    "v": 0.12096774193548387,
+    "width": 0.03333333333333333,
+    "height": 0.10887096774193548
+  },
+  {
+    "id": "vapor-01-broadcom-1",
+    "deviceId": "vapor-01",
+    "face": "rear",
+    "kind": "sfp28",
+    "group": "broadcom",
+    "texture": "/textures/vapor-01-rear.png",
+    "imageSize": [
+      1200,
+      248
+    ],
+    "bounds": [
+      1007.0,
+      33.5,
+      1043.0,
+      54.5
+    ],
+    "pixel": [
+      1025.0,
+      44.0
+    ],
+    "u": 0.8541666666666666,
+    "v": 0.8225806451612903,
+    "width": 0.03,
+    "height": 0.0846774193548387
+  },
+  {
+    "id": "vapor-01-broadcom-2",
+    "deviceId": "vapor-01",
+    "face": "rear",
+    "kind": "sfp28",
+    "group": "broadcom",
+    "texture": "/textures/vapor-01-rear.png",
+    "imageSize": [
+      1200,
+      248
+    ],
+    "bounds": [
+      1070.0,
+      33.5,
+      1106.0,
+      54.5
+    ],
+    "pixel": [
+      1088.0,
+      44.0
+    ],
+    "u": 0.9066666666666666,
+    "v": 0.8225806451612903,
+    "width": 0.03,
+    "height": 0.0846774193548387
+  },
+  {
+    "id": "vapor-01-mellanox-1",
+    "deviceId": "vapor-01",
+    "face": "rear",
+    "kind": "sfp28",
+    "group": "mellanox",
+    "texture": "/textures/vapor-01-rear.png",
+    "imageSize": [
+      1200,
+      248
+    ],
+    "bounds": [
+      1007.0,
+      90.5,
+      1043.0,
+      111.5
+    ],
+    "pixel": [
+      1025.0,
+      101.0
+    ],
+    "u": 0.8541666666666666,
+    "v": 0.592741935483871,
+    "width": 0.03,
+    "height": 0.0846774193548387
+  },
+  {
+    "id": "vapor-01-mellanox-2",
+    "deviceId": "vapor-01",
+    "face": "rear",
+    "kind": "sfp28",
+    "group": "mellanox",
+    "texture": "/textures/vapor-01-rear.png",
+    "imageSize": [
+      1200,
+      248
+    ],
+    "bounds": [
+      1070.0,
+      90.5,
+      1106.0,
+      111.5
+    ],
+    "pixel": [
+      1088.0,
+      101.0
+    ],
+    "u": 0.9066666666666666,
+    "v": 0.592741935483871,
+    "width": 0.03,
+    "height": 0.0846774193548387
+  },
+  {
+    "id": "vapor-02-oob-1",
+    "deviceId": "vapor-02",
+    "face": "rear",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/vapor-02-rear.png",
+    "imageSize": [
+      1200,
+      248
+    ],
+    "bounds": [
+      310.0,
+      204.5,
+      350.0,
+      231.5
+    ],
+    "pixel": [
+      330.0,
+      218.0
+    ],
+    "u": 0.275,
+    "v": 0.12096774193548387,
+    "width": 0.03333333333333333,
+    "height": 0.10887096774193548
+  },
+  {
+    "id": "vapor-02-oob-2",
+    "deviceId": "vapor-02",
+    "face": "rear",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/vapor-02-rear.png",
+    "imageSize": [
+      1200,
+      248
+    ],
+    "bounds": [
+      373.0,
+      204.5,
+      413.0,
+      231.5
+    ],
+    "pixel": [
+      393.0,
+      218.0
+    ],
+    "u": 0.3275,
+    "v": 0.12096774193548387,
+    "width": 0.03333333333333333,
+    "height": 0.10887096774193548
+  },
+  {
+    "id": "vapor-02-idrac",
+    "deviceId": "vapor-02",
+    "face": "rear",
+    "kind": "idrac",
+    "group": "idrac",
+    "texture": "/textures/vapor-02-rear.png",
+    "imageSize": [
+      1200,
+      248
+    ],
+    "bounds": [
+      741.0,
+      204.5,
+      781.0,
+      231.5
+    ],
+    "pixel": [
+      761.0,
+      218.0
+    ],
+    "u": 0.6341666666666667,
+    "v": 0.12096774193548387,
+    "width": 0.03333333333333333,
+    "height": 0.10887096774193548
+  },
+  {
+    "id": "vapor-02-broadcom-1",
+    "deviceId": "vapor-02",
+    "face": "rear",
+    "kind": "sfp28",
+    "group": "broadcom",
+    "texture": "/textures/vapor-02-rear.png",
+    "imageSize": [
+      1200,
+      248
+    ],
+    "bounds": [
+      1007.0,
+      33.5,
+      1043.0,
+      54.5
+    ],
+    "pixel": [
+      1025.0,
+      44.0
+    ],
+    "u": 0.8541666666666666,
+    "v": 0.8225806451612903,
+    "width": 0.03,
+    "height": 0.0846774193548387
+  },
+  {
+    "id": "vapor-02-broadcom-2",
+    "deviceId": "vapor-02",
+    "face": "rear",
+    "kind": "sfp28",
+    "group": "broadcom",
+    "texture": "/textures/vapor-02-rear.png",
+    "imageSize": [
+      1200,
+      248
+    ],
+    "bounds": [
+      1070.0,
+      33.5,
+      1106.0,
+      54.5
+    ],
+    "pixel": [
+      1088.0,
+      44.0
+    ],
+    "u": 0.9066666666666666,
+    "v": 0.8225806451612903,
+    "width": 0.03,
+    "height": 0.0846774193548387
+  },
+  {
+    "id": "vapor-02-mellanox-1",
+    "deviceId": "vapor-02",
+    "face": "rear",
+    "kind": "sfp28",
+    "group": "mellanox",
+    "texture": "/textures/vapor-02-rear.png",
+    "imageSize": [
+      1200,
+      248
+    ],
+    "bounds": [
+      1007.0,
+      90.5,
+      1043.0,
+      111.5
+    ],
+    "pixel": [
+      1025.0,
+      101.0
+    ],
+    "u": 0.8541666666666666,
+    "v": 0.592741935483871,
+    "width": 0.03,
+    "height": 0.0846774193548387
+  },
+  {
+    "id": "vapor-02-mellanox-2",
+    "deviceId": "vapor-02",
+    "face": "rear",
+    "kind": "sfp28",
+    "group": "mellanox",
+    "texture": "/textures/vapor-02-rear.png",
+    "imageSize": [
+      1200,
+      248
+    ],
+    "bounds": [
+      1070.0,
+      90.5,
+      1106.0,
+      111.5
+    ],
+    "pixel": [
+      1088.0,
+      101.0
+    ],
+    "u": 0.9066666666666666,
+    "v": 0.592741935483871,
+    "width": 0.03,
+    "height": 0.0846774193548387
+  },
+  {
+    "id": "vapor-03-oob-1",
+    "deviceId": "vapor-03",
+    "face": "rear",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/vapor-03-rear.png",
+    "imageSize": [
+      1200,
+      248
+    ],
+    "bounds": [
+      310.0,
+      204.5,
+      350.0,
+      231.5
+    ],
+    "pixel": [
+      330.0,
+      218.0
+    ],
+    "u": 0.275,
+    "v": 0.12096774193548387,
+    "width": 0.03333333333333333,
+    "height": 0.10887096774193548
+  },
+  {
+    "id": "vapor-03-oob-2",
+    "deviceId": "vapor-03",
+    "face": "rear",
+    "kind": "rj45",
+    "group": "oob",
+    "texture": "/textures/vapor-03-rear.png",
+    "imageSize": [
+      1200,
+      248
+    ],
+    "bounds": [
+      373.0,
+      204.5,
+      413.0,
+      231.5
+    ],
+    "pixel": [
+      393.0,
+      218.0
+    ],
+    "u": 0.3275,
+    "v": 0.12096774193548387,
+    "width": 0.03333333333333333,
+    "height": 0.10887096774193548
+  },
+  {
+    "id": "vapor-03-idrac",
+    "deviceId": "vapor-03",
+    "face": "rear",
+    "kind": "idrac",
+    "group": "idrac",
+    "texture": "/textures/vapor-03-rear.png",
+    "imageSize": [
+      1200,
+      248
+    ],
+    "bounds": [
+      741.0,
+      204.5,
+      781.0,
+      231.5
+    ],
+    "pixel": [
+      761.0,
+      218.0
+    ],
+    "u": 0.6341666666666667,
+    "v": 0.12096774193548387,
+    "width": 0.03333333333333333,
+    "height": 0.10887096774193548
+  },
+  {
+    "id": "vapor-03-broadcom-1",
+    "deviceId": "vapor-03",
+    "face": "rear",
+    "kind": "sfp28",
+    "group": "broadcom",
+    "texture": "/textures/vapor-03-rear.png",
+    "imageSize": [
+      1200,
+      248
+    ],
+    "bounds": [
+      1007.0,
+      33.5,
+      1043.0,
+      54.5
+    ],
+    "pixel": [
+      1025.0,
+      44.0
+    ],
+    "u": 0.8541666666666666,
+    "v": 0.8225806451612903,
+    "width": 0.03,
+    "height": 0.0846774193548387
+  },
+  {
+    "id": "vapor-03-broadcom-2",
+    "deviceId": "vapor-03",
+    "face": "rear",
+    "kind": "sfp28",
+    "group": "broadcom",
+    "texture": "/textures/vapor-03-rear.png",
+    "imageSize": [
+      1200,
+      248
+    ],
+    "bounds": [
+      1070.0,
+      33.5,
+      1106.0,
+      54.5
+    ],
+    "pixel": [
+      1088.0,
+      44.0
+    ],
+    "u": 0.9066666666666666,
+    "v": 0.8225806451612903,
+    "width": 0.03,
+    "height": 0.0846774193548387
+  },
+  {
+    "id": "vapor-03-mellanox-1",
+    "deviceId": "vapor-03",
+    "face": "rear",
+    "kind": "sfp28",
+    "group": "mellanox",
+    "texture": "/textures/vapor-03-rear.png",
+    "imageSize": [
+      1200,
+      248
+    ],
+    "bounds": [
+      1007.0,
+      90.5,
+      1043.0,
+      111.5
+    ],
+    "pixel": [
+      1025.0,
+      101.0
+    ],
+    "u": 0.8541666666666666,
+    "v": 0.592741935483871,
+    "width": 0.03,
+    "height": 0.0846774193548387
+  },
+  {
+    "id": "vapor-03-mellanox-2",
+    "deviceId": "vapor-03",
+    "face": "rear",
+    "kind": "sfp28",
+    "group": "mellanox",
+    "texture": "/textures/vapor-03-rear.png",
+    "imageSize": [
+      1200,
+      248
+    ],
+    "bounds": [
+      1070.0,
+      90.5,
+      1106.0,
+      111.5
+    ],
+    "pixel": [
+      1088.0,
+      101.0
+    ],
+    "u": 0.9066666666666666,
+    "v": 0.592741935483871,
+    "width": 0.03,
+    "height": 0.0846774193548387
+  },
+  {
+    "id": "ups-dc-out",
+    "deviceId": "syndome-ups",
+    "face": "rear",
+    "kind": "anderson",
+    "group": "battery",
+    "texture": "/textures/syndome-ups-rear.png",
+    "imageSize": [
+      1920,
+      400
+    ],
+    "bounds": [
+      1680,
+      245,
+      1848,
+      353
+    ],
+    "pixel": [
+      1764.0,
+      299.0
+    ],
+    "u": 0.91875,
+    "v": 0.25249999999999995,
+    "width": 0.0875,
+    "height": 0.27
+  },
+  {
+    "id": "battery-dc-in",
+    "deviceId": "syndome-battery-pack",
+    "face": "rear",
+    "kind": "anderson",
+    "group": "battery",
+    "texture": "/textures/syndome-battery-rear.png",
+    "imageSize": [
+      1920,
+      600
+    ],
+    "bounds": [
+      128,
+      219,
+      328,
+      375
+    ],
+    "pixel": [
+      228.0,
+      297.0
+    ],
+    "u": 0.11875,
+    "v": 0.505,
+    "width": 0.10416666666666667,
+    "height": 0.26
+  },
+  {
+    "id": "u40-lc-1",
+    "deviceId": "u40-fiber-patch",
+    "face": "front",
+    "kind": "lc-fiber",
+    "group": "fiber",
+    "texture": "/textures/u40-patch-front.png",
+    "imageSize": [
+      1200,
+      79
+    ],
+    "bounds": [
+      147,
+      12,
+      177,
+      34
+    ],
+    "pixel": [
+      162.0,
+      23.0
+    ],
+    "u": 0.135,
+    "v": 0.7088607594936709,
+    "width": 0.025,
+    "height": 0.27848101265822783
+  },
+  {
+    "id": "u40-lc-2",
+    "deviceId": "u40-fiber-patch",
+    "face": "front",
+    "kind": "lc-fiber",
+    "group": "fiber",
+    "texture": "/textures/u40-patch-front.png",
+    "imageSize": [
+      1200,
+      79
+    ],
+    "bounds": [
+      187,
+      19,
+      217,
+      41
+    ],
+    "pixel": [
+      202.0,
+      30.0
+    ],
+    "u": 0.16833333333333333,
+    "v": 0.620253164556962,
+    "width": 0.025,
+    "height": 0.27848101265822783
+  },
+  {
+    "id": "u40-lc-3",
+    "deviceId": "u40-fiber-patch",
+    "face": "front",
+    "kind": "lc-fiber",
+    "group": "fiber",
+    "texture": "/textures/u40-patch-front.png",
+    "imageSize": [
+      1200,
+      79
+    ],
+    "bounds": [
+      226,
+      26,
+      256,
+      48
+    ],
+    "pixel": [
+      241.0,
+      37.0
+    ],
+    "u": 0.20083333333333334,
+    "v": 0.5316455696202531,
+    "width": 0.025,
+    "height": 0.27848101265822783
+  },
+  {
+    "id": "u40-lc-4",
+    "deviceId": "u40-fiber-patch",
+    "face": "front",
+    "kind": "lc-fiber",
+    "group": "fiber",
+    "texture": "/textures/u40-patch-front.png",
+    "imageSize": [
+      1200,
+      79
+    ],
+    "bounds": [
+      265,
+      32,
+      295,
+      54
+    ],
+    "pixel": [
+      280.0,
+      43.0
+    ],
+    "u": 0.23333333333333334,
+    "v": 0.45569620253164556,
+    "width": 0.025,
+    "height": 0.27848101265822783
+  },
+  {
+    "id": "u40-lc-5",
+    "deviceId": "u40-fiber-patch",
+    "face": "front",
+    "kind": "lc-fiber",
+    "group": "fiber",
+    "texture": "/textures/u40-patch-front.png",
+    "imageSize": [
+      1200,
+      79
+    ],
+    "bounds": [
+      304,
+      38,
+      334,
+      60
+    ],
+    "pixel": [
+      319.0,
+      49.0
+    ],
+    "u": 0.2658333333333333,
+    "v": 0.379746835443038,
+    "width": 0.025,
+    "height": 0.27848101265822783
+  },
+  {
+    "id": "u40-lc-6",
+    "deviceId": "u40-fiber-patch",
+    "face": "front",
+    "kind": "lc-fiber",
+    "group": "fiber",
+    "texture": "/textures/u40-patch-front.png",
+    "imageSize": [
+      1200,
+      79
+    ],
+    "bounds": [
+      343,
+      45,
+      373,
+      67
+    ],
+    "pixel": [
+      358.0,
+      56.0
+    ],
+    "u": 0.29833333333333334,
+    "v": 0.2911392405063291,
+    "width": 0.025,
+    "height": 0.27848101265822783
+  }
+]

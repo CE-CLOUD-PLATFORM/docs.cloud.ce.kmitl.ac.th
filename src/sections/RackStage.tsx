@@ -1,7 +1,9 @@
-import React, { Suspense, useEffect, useRef } from 'react';
+import React, { Suspense, useEffect, useLayoutEffect, useRef } from 'react';
 import { gsap } from '../story/gsap';
 import { HERO, TIERS } from '../story/content';
 import { createStageState, type StageState } from '../story/stageState';
+
+const useIsomorphicLayoutEffect = typeof window !== 'undefined' ? useLayoutEffect : useEffect;
 
 const LazyRackViewer3D = React.lazy(() =>
   import('../components/RackViewer3D').then((m) => ({ default: m.RackViewer3D }))
@@ -13,13 +15,14 @@ export const RackStage: React.FC = () => {
     ...createStageState(),
     // Default to fully built so mobile, reduced-motion, and SSR/tests see the complete rack
     build: 1,
+    networkWiring: 1,
   });
 
-  useEffect(() => {
+  useIsomorphicLayoutEffect(() => {
     const stage = stageRef.current;
     if (!stage || typeof window === 'undefined' || !window.matchMedia) return;
 
-    const mm = gsap.matchMedia();
+    const mm = gsap.matchMedia(stage);
 
     mm.add('(min-width: 768px) and (prefers-reduced-motion: no-preference)', () => {
       const state = stateRef.current;
@@ -36,10 +39,11 @@ export const RackStage: React.FC = () => {
 
       const tierLayers = TIERS.map((t) => stage.querySelector(`.tier-${t.id}`));
       const heroEl = stage.querySelector<HTMLElement>('.layer.hero');
+      const rackWrapEl = stage.querySelector<HTMLElement>('.rack-canvas-wrap');
       const getCenterOffsetX = (el: HTMLElement | null) =>
         el ? window.innerWidth / 2 - (el.offsetLeft + el.offsetWidth / 2) : 0;
 
-      gsap.set('.rack-canvas-wrap', { autoAlpha: 0, scale: 0.96 });
+      gsap.set('.rack-canvas-wrap', { autoAlpha: 0, scale: 0.96, x: 0 });
       gsap.set('.layer.hero', {
         autoAlpha: 1,
         y: 0,
@@ -47,119 +51,90 @@ export const RackStage: React.FC = () => {
         scale: 1.06,
       });
       gsap.set('.hero-scroll-cue', { autoAlpha: 1, y: 0 });
-      gsap.set(tierLayers, { autoAlpha: 0, y: 40 });
+      gsap.set(tierLayers, { autoAlpha: 0, y: 20 });
 
+      const actLabels = gsap.utils.toArray<HTMLElement>('.rack-act', stage);
+      const progressBar = stage.querySelector('.rack-story-progress');
+      gsap.set('.rack-narrative', { autoAlpha: 1 });
+      gsap.set(actLabels, { color: '#9ca3af' });
+      gsap.set(progressBar, { scaleX: 0, transformOrigin: 'left center' });
+
+      // Explicit beats make fast seeks and reverse scrolling resolve to the same story pose.
       const tl = gsap.timeline({
-        defaults: { ease: 'power1.inOut' },
+        defaults: { ease: 'power2.inOut' },
+        onUpdate: () => {
+          const time = tl.time();
+          state.tier = time < 2.9 || time >= 14.1 ? 'none'
+            : time < 5.2 ? 'power' : time < 7.8 ? 'compute' : 'network';
+        },
         scrollTrigger: {
           trigger: stage,
           start: 'top top',
-          end: '+=520%',
+          end: '+=620%',
           pin: true,
-          scrub: 1,
+          scrub: 1.35,
           anticipatePin: 1,
           invalidateOnRefresh: true,
         },
       });
 
-      // 0 -> 1. Hero shifts from center to left while 3D rack fades in and begins building
-      tl.to('.hero-scroll-cue', { autoAlpha: 0, y: -10, duration: 0.35 }, 0)
-        .to('.layer.hero', { x: 0, scale: 1, duration: 0.9, ease: 'power2.out' }, 0)
-        .to('.rack-canvas-wrap', { autoAlpha: 1, scale: 1, duration: 0.8, ease: 'power2.out' }, 0.15)
-        // 1. Rack assembles bottom-to-top with a gentle camera settle
-        .to(
-          state,
-          {
-            build: 1,
-            camTheta: 0.3,
-            camPhi: 1.48,
-            camRadius: 13.4,
-            camTargetY: -0.1,
-            duration: 2.6,
-            ease: 'none',
-          },
-          0.2
-        )
-        .to('.layer.hero', { autoAlpha: 0, y: -36, duration: 0.55 }, '>-0.55')
-        // 2. Power tier: glide down to UPS & Battery + illuminate PDU power bus
-        .to(state, {
-          camTheta: -0.36,
-          camPhi: 1.58,
-          camRadius: 6.4,
-          camTargetY: -3.45,
-          dim: 1,
-          powerFlow: 1,
-          duration: 1.1,
-          onStart: () => {
-            state.tier = 'power';
-          },
-          onReverseComplete: () => {
-            state.tier = 'none';
-          },
-        })
-        .fromTo('.tier-power', { autoAlpha: 0, y: 36 }, { autoAlpha: 1, y: 0, duration: 0.5 }, '<0.15')
-        .to('.tier-power', { autoAlpha: 0, y: -36, duration: 0.5 }, '+=0.85')
-        // 3. Compute tier: rise to valve-01 & vapor-01..03 as vapor condenses into the cloud
-        .to(state, {
-          camTheta: 0.42,
-          camPhi: 1.48,
-          camRadius: 8.2,
-          camTargetY: -0.15,
-          powerFlow: 0,
-          vaporCloud: 1,
-          duration: 1.25,
-          onStart: () => {
-            state.tier = 'compute';
-          },
-          onReverseComplete: () => {
-            state.tier = 'power';
-          },
-        })
-        .fromTo('.tier-compute', { autoAlpha: 0, y: 36 }, { autoAlpha: 1, y: 0, duration: 0.5 }, '<0.2')
-        .to('.tier-compute', { autoAlpha: 0, y: -36, duration: 0.5 }, '+=0.95')
-        // 4a. Network tier (part 1): frame front switches & router as front patch cables plug in
-        .to(state, {
-          camTheta: -0.24,
-          camPhi: 1.42,
-          camRadius: 7.4,
-          camTargetY: 2.2,
-          vaporCloud: 0,
-          networkWiring: 0.42,
-          duration: 0.9,
-          onStart: () => {
-            state.tier = 'network';
-          },
-          onReverseComplete: () => {
-            state.tier = 'compute';
-          },
-        })
-        .fromTo('.tier-network', { autoAlpha: 0, y: 36 }, { autoAlpha: 1, y: 0, duration: 0.5 }, '<0.15')
-        // 4b. Network tier (part 2): smooth circular orbit around the left side of the rack to the rear server NIC wiring
-        .to(state, {
-          camTheta: -2.42,
-          camPhi: 1.45,
-          camRadius: 8.2,
-          camTargetY: 0.55,
-          networkWiring: 1,
-          duration: 1.35,
-        })
-        .to('.tier-network', { autoAlpha: 0, y: -36, duration: 0.5 }, '+=0.55')
-        // 5. Pull back to wide rear 3/4 view
-        .to(state, {
-          camTheta: -2.85,
-          camPhi: 1.48,
-          camRadius: 13.2,
-          camTargetY: -0.1,
-          dim: 0,
-          networkWiring: 0,
-          duration: 1,
-          onStart: () => {
-            state.tier = 'none';
-          },
-          onReverseComplete: () => {
-            state.tier = 'network';
-          },
-        });
+      // Build: a quiet arrival, then bottom-to-top installation.
+      tl.addLabel('build', 0)
+        .to('.hero-scroll-cue', { autoAlpha: 0, y: -8, duration: 0.4 }, 0)
+        .to('.layer.hero', { x: 0, scale: 1, duration: 1.2, ease: 'power2.out' }, 0)
+        .to('.rack-canvas-wrap', { autoAlpha: 1, scale: 1, duration: 1.1 }, 0.25)
+        .to(state, { build: 1, camTheta: 0.3, camPhi: 1.48, camRadius: 13.4,
+          camTargetY: -0.1, duration: 2.8, ease: 'none' }, 0.3)
+        .to('.layer.hero', { autoAlpha: 0, y: -20, duration: 0.65 }, 2.6)
+        // Power: follow the bus from the battery into the vertical rails.
+        .addLabel('power', 2.9)
+        .to(state, { camTheta: -0.36, camPhi: 1.58, camRadius: 6.4,
+          camTargetY: -3.45, dim: 1, powerFlow: 1, duration: 1.35 }, 'power')
+        .to('.tier-power', { autoAlpha: 1, y: 0, duration: 0.65 }, 'power+=0.45')
+        .to('.tier-power', { autoAlpha: 0, y: -18, duration: 0.55 }, 4.9)
+        // Compute: an unhurried rise, rail extension, then cloud condensation.
+        .addLabel('compute', 5.2)
+        .to(state, { camTheta: 0.42, camPhi: 1.48, camRadius: 8.2,
+          camTargetY: -0.15, powerFlow: 0, duration: 1.45 }, 'compute')
+        .to(state, { vaporCloud: 1, duration: 1.7 }, 'compute+=0.25')
+        .to('.tier-compute', { autoAlpha: 1, y: 0, duration: 0.65 }, 'compute+=0.45')
+        .to('.tier-compute', { autoAlpha: 0, y: -18, duration: 0.55 }, 7.5)
+        // Network / front: hold the SFP28 and QSFP28 cages while the stack seats.
+        .addLabel('network', 7.8)
+        .to(state, { camTheta: -0.24, camPhi: 1.42, camRadius: 6.8,
+          camTargetY: 2.2, vaporCloud: 0, duration: 1.3 }, 'network')
+        .to(state, { networkWiring: 0.42, duration: 1.5, ease: 'none' }, 'network+=0.25')
+        .to('.tier-network', { autoAlpha: 1, y: 0, duration: 0.65 }, 'network+=0.4')
+        // Network / side channel: a continuous circular arc at a safe radius.
+        .addLabel('side-channel', 10.3)
+        .to(state, { camTheta: -1.5, camPhi: 1.46, camRadius: 7.4,
+          camTargetY: 0.8, networkWiring: 0.72, duration: 1.15, ease: 'sine.in' }, 'side-channel')
+        // Rear: finish the arc and move close enough to read the four NIC fabrics.
+        .addLabel('rear-nics', 11.45)
+        .to(state, { camTheta: -2.6, camPhi: 1.49, camRadius: 6.4,
+          camTargetY: -0.15, networkWiring: 1, duration: 1.3, ease: 'sine.out' }, 'rear-nics')
+        .to('.tier-network', { autoAlpha: 0, y: -18, duration: 0.6 }, 13.65)
+        // Pullback: leave the complete wiring in place for the final wide portrait.
+        .addLabel('full-rack', 14.1)
+        .to(state, { camTheta: -2.7, camPhi: 1.48, camRadius: 16.0,
+          camTargetY: -0.1, dim: 0, duration: 1.55 }, 'full-rack')
+        .to('.rack-canvas-wrap', { x: () => getCenterOffsetX(rackWrapEl), duration: 1.55 }, 'full-rack')
+        .to('.rack-narrative', { autoAlpha: 0, duration: 0.85 }, 'full-rack')
+        .to({}, { duration: 0.5 });
+
+      const storyDuration = tl.duration();
+      tl.to(progressBar, { scaleX: 1, duration: storyDuration, ease: 'none' }, 0);
+      const actTimes = [0, 2.9, 5.2, 7.8];
+      actLabels.forEach((label, index) => {
+        tl.to(label, { color: '#111827', duration: 0.45 }, actTimes[index]);
+        if (index < actLabels.length - 1) {
+          tl.to(label, { color: '#9ca3af', duration: 0.45 }, actTimes[index + 1]);
+        }
+      });
+
+      return () => {
+        Object.assign(state, createStageState(), { build: 1, networkWiring: 1 });
+      };
     });
 
     return () => {
@@ -198,6 +173,15 @@ export const RackStage: React.FC = () => {
         </Suspense>
       </div>
 
+      <div className="rack-narrative" aria-hidden="true">
+        <div className="rack-acts">
+          {['Build', 'Power', 'Compute', 'Network'].map((act) => (
+            <span className="rack-act" key={act}>{act}</span>
+          ))}
+        </div>
+        <div className="rack-story-track"><div className="rack-story-progress" /></div>
+      </div>
+
       {/* Stacked Text Layers */}
       <div className="relative md:grid md:h-full md:place-items-center md:justify-items-start px-6 py-8 md:py-0 md:pl-12 lg:pl-24 md:w-[44%] lg:w-[46%] pointer-events-none space-y-10 md:space-y-0">
         {/* Hero Layer */}
@@ -208,7 +192,7 @@ export const RackStage: React.FC = () => {
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
             <a
-              href="/guides/quick-start/"
+              href="/quick-start/"
               className="inline-flex items-center gap-2 rounded-full bg-[#f6871f] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-orange-600"
             >
               <span>Quick start</span>
@@ -237,9 +221,12 @@ export const RackStage: React.FC = () => {
               </svg>
             </a>
           </div>
-          <div className="hero-scroll-cue hidden md:flex justify-center pt-4" aria-hidden="true">
+          <div className="hero-scroll-cue hidden md:flex flex-col items-center gap-2 pt-4" aria-hidden="true">
+            <span className="font-mono text-[11px] uppercase tracking-widest text-gray-400">
+              Scroll to explore
+            </span>
             <svg
-              className="hero-scroll-arrow w-6 h-6 text-orange-500"
+              className="hero-scroll-arrow w-5 h-5 text-orange-500"
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
@@ -267,6 +254,7 @@ export const RackStage: React.FC = () => {
             <p className="font-mono text-xs sm:text-sm text-gray-500 leading-relaxed">
               {tier.devices.map((d) => d.name).join(' · ')}
             </p>
+
           </div>
         ))}
       </div>

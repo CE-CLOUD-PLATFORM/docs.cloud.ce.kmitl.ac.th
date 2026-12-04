@@ -6,18 +6,29 @@ import tailwindcss from '@tailwindcss/vite';
 
 // https://astro.build/config
 export default defineConfig({
+	site: 'https://docs.cloud.ce.kmitl.ac.th',
 	integrations: [
 		react(),
 		starlight({
 			title: 'CE Cloud Docs',
-			description: 'Self-service cloud computing documentation for CE KMITL students.',
+			description: 'Self-service cloud computing for CE KMITL students.',
 			logo: {
 				light: './src/assets/ce-cloud-logo-light.svg',
 				dark: './src/assets/ce-cloud-logo-dark.svg',
 				replacesTitle: true,
 			},
 			favicon: '/favicon.svg',
+			social: [
+				{
+					icon: 'github',
+					label: 'GitHub',
+					href: 'https://github.com/CE-CLOUD-PLATFORM/docs.cloud.ce.kmitl.ac.th',
+				},
+			],
 			customCss: ['./src/styles/custom.css'],
+			components: {
+				ThemeSelect: './src/components/ThemeToggle.astro',
+			},
 			head: [
 				{
 					tag: 'meta',
@@ -31,8 +42,8 @@ export default defineConfig({
 				{
 					label: 'Guides',
 					items: [
-						{ label: 'Quick Start', slug: 'guides/quick-start' },
-						{ label: 'Example Guide', slug: 'guides/example' },
+						{ label: 'Quick Start', slug: 'quick-start' },
+						{ label: 'VPN', slug: 'vpn' },
 					],
 				},
 				{
