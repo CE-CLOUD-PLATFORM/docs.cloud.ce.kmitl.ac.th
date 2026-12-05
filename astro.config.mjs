@@ -37,6 +37,48 @@ export default defineConfig({
 						content: '#f6871f',
 					},
 				},
+				{
+					tag: 'meta',
+					attrs: {
+						property: 'og:image',
+						content: 'https://docs.cloud.ce.kmitl.ac.th/og.png',
+					},
+				},
+				{
+					tag: 'meta',
+					attrs: {
+						property: 'og:image:width',
+						content: '1734',
+					},
+				},
+				{
+					tag: 'meta',
+					attrs: {
+						property: 'og:image:height',
+						content: '907',
+					},
+				},
+				{
+					tag: 'meta',
+					attrs: {
+						property: 'og:image:alt',
+						content: 'CE Cloud Docs — Self-service cloud computing for CE KMITL students.',
+					},
+				},
+				{
+					tag: 'meta',
+					attrs: {
+						name: 'twitter:image',
+						content: 'https://docs.cloud.ce.kmitl.ac.th/og.png',
+					},
+				},
+				{
+					tag: 'meta',
+					attrs: {
+						name: 'twitter:image:alt',
+						content: 'CE Cloud Docs — Self-service cloud computing for CE KMITL students.',
+					},
+				},
 			],
 			sidebar: [
 				{

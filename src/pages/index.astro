@@ -1,6 +1,11 @@
 ---
 import '../styles/about.css';
 import { App } from '../App';
+
+const title = 'CE Cloud Platform — Documentation';
+const description = 'Self-service cloud computing for CE KMITL students.';
+const canonicalUrl = new URL(Astro.url.pathname, Astro.site).toString();
+const ogImageUrl = new URL('/og.png', Astro.site).toString();
 ---
 
 <!doctype html>
@@ -10,7 +15,27 @@ import { App } from '../App';
     <link rel="icon" type="image/svg+xml" href="/brand/ce-cloud-platform-logo.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f6871f" />
-    <title>CE Cloud Platform — Docs</title>
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="CE Cloud Documentation" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:width" content="1734" />
+    <meta property="og:image:height" content="907" />
+    <meta property="og:image:alt" content={description} />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <meta name="twitter:image:alt" content={description} />
   </head>
   <body>
     <a
