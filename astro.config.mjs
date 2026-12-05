@@ -3,6 +3,9 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import react from '@astrojs/react';
 import tailwindcss from '@tailwindcss/vite';
+import starlightSidebarSwipe from 'starlight-sidebar-swipe';
+import starlightQuiz from 'starlight-quiz';
+import starlightImageZoom from 'starlight-image-zoom';
 
 // https://astro.build/config
 export default defineConfig({
@@ -12,6 +15,11 @@ export default defineConfig({
 		starlight({
 			title: 'CE Cloud Docs',
 			description: 'Self-service cloud computing for CE KMITL students.',
+			plugins: [
+				starlightSidebarSwipe(),
+				starlightQuiz(),
+				starlightImageZoom(),
+			],
 			logo: {
 				light: './src/assets/ce-cloud-logo-light.svg',
 				dark: './src/assets/ce-cloud-logo-dark.svg',
