@@ -1,0 +1,31 @@
+docs:
+  - changed-files:
+      - any-glob-to-any-file:
+          - 'src/content/docs/**'
+          - 'README.md'
+
+home-page:
+  - changed-files:
+      - any-glob-to-any-file:
+          - 'src/home/**'
+          - 'src/pages/index.astro'
+
+assets:
+  - changed-files:
+      - any-glob-to-any-file:
+          - 'public/**'
+          - 'src/assets/**'
+
+config:
+  - changed-files:
+      - any-glob-to-any-file:
+          - 'astro.config.mjs'
+          - 'package.json'
+          - 'package-lock.json'
+          - 'tsconfig.json'
+          - 'src/content.config.ts'
+
+ci:
+  - changed-files:
+      - any-glob-to-any-file:
+          - '.github/**'
