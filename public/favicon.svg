@@ -1,29 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <!-- Document page silhouette with folded top-right corner -->
+  <!-- Bottom page edges (book thickness) -->
   <path
-    d="M84 36 H344 L444 136 V448 A28 28 0 0 1 416 476 H84 A28 28 0 0 1 56 448 V64 A28 28 0 0 1 84 36 Z"
+    d="M82 404 V440 A36 36 0 0 0 118 476 H430 A22 22 0 0 0 452 454 V404 Z"
+    fill="#e2e8f0"
+    stroke="#0f172a"
+    stroke-width="22"
+    stroke-linejoin="round"
+  />
+
+  <!-- Main book cover -->
+  <rect
+    x="60"
+    y="36"
+    width="392"
+    height="384"
+    rx="30"
     fill="#ffffff"
     stroke="#0f172a"
     stroke-width="22"
     stroke-linejoin="round"
   />
-  <!-- Folded corner flap in brand orange -->
+
+  <!-- Orange book spine on the left -->
   <path
-    d="M344 36 V116 A20 20 0 0 0 364 136 H444 Z"
+    d="M90 36 H134 V420 H90 A30 30 0 0 1 60 390 V66 A30 30 0 0 1 90 36 Z"
     fill="#f6871f"
     stroke="#0f172a"
     stroke-width="22"
     stroke-linejoin="round"
   />
 
-  <!-- CE Cloud mark -->
-  <g transform="translate(228, 224) scale(1.18) translate(-332.11, -252.99)">
+  <!-- Bookmark ribbon peeking at bottom -->
+  <path
+    d="M348 420 V488 L378 468 L408 488 V420 Z"
+    fill="#f6871f"
+    stroke="#0f172a"
+    stroke-width="18"
+    stroke-linejoin="round"
+  />
+
+  <!-- CE Cloud mark centered on book cover -->
+  <g transform="translate(292, 228) scale(1.18) translate(-332.11, -252.99)">
     <path fill="#949494" d="M391.19,251.86c0,31.22-25.31,56.54-56.54,56.54-17.25,0-32.7-7.73-43.07-19.91l59.3-27.69-13.04-27.91-59.08,27.59c-.43-2.81-.65-5.68-.65-8.61,0-31.22,25.31-56.54,56.54-56.54s56.54,25.31,56.54,56.54Z"/>
     <path fill="#f6871f" d="M430.81,291.85c-15.39,39.56-53.84,67.59-98.84,67.59-58.56,0-106.03-47.47-106.03-106.03s47.47-106.03,106.03-106.03c15.68,0,30.56,3.4,43.95,9.51l-10.08,22.67c-9.83-4.38-20.72-6.81-32.18-6.81-43.76,0-79.24,35.48-79.24,79.24s35.48,79.24,79.24,79.24c32.47,0,60.37-19.52,72.61-47.47l24.54,8.08Z"/>
   </g>
-
-  <!-- Bold documentation text lines -->
-  <rect x="120" y="362" width="260" height="26" rx="13" fill="#0f172a" />
-  <rect x="120" y="408" width="184" height="26" rx="13" fill="#64748b" />
 </svg>
