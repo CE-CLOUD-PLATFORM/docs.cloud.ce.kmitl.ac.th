@@ -1,0 +1,27 @@
+---
+import { OG_HEIGHT, OG_WIDTH } from '../lib/og';
+
+const { head, id, entry } = Astro.locals.starlightRoute;
+
+const isDocPage = id !== '404' && Boolean(entry?.data?.title);
+const ogSlug = entry?.id || 'index';
+const ogImageUrl = new URL(
+	isDocPage ? `/og/${ogSlug}.png` : '/og.png',
+	Astro.site
+).toString();
+const ogImageWidth = isDocPage ? String(OG_WIDTH) : '1734';
+const ogImageHeight = isDocPage ? String(OG_HEIGHT) : '907';
+const ogImageAlt = isDocPage
+	? `${entry.data.title} — CE Cloud Docs`
+	: 'CE Cloud Docs — Self-service cloud computing for CE KMITL students.';
+---
+
+{head.map(({ tag: Tag, attrs, content }) => (
+	<Tag {...attrs} set:html={content} />
+))}
+<meta property="og:image" content={ogImageUrl} />
+<meta property="og:image:width" content={ogImageWidth} />
+<meta property="og:image:height" content={ogImageHeight} />
+<meta property="og:image:alt" content={ogImageAlt} />
+<meta name="twitter:image" content={ogImageUrl} />
+<meta name="twitter:image:alt" content={ogImageAlt} />
