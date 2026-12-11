@@ -56,8 +56,11 @@ npm run astro -- dev stop
 .
 ├── .github/
 │   ├── assets/             # Repository-only assets (README banner)
+│   ├── labeler.yml         # Path-based PR label rules
 │   └── workflows/
-│       └── deploy.yml      # GitHub Pages deployment workflow
+│       ├── ci.yml          # PR build, internal link check, and OG artifact upload
+│       ├── deploy.yml      # GitHub Pages deployment workflow
+│       └── pr-labeler.yml  # Automatic PR labeling workflow
 ├── public/
 │   ├── authors/            # Contributor portraits for the landing page
 │   ├── brand/              # Brand logo assets
