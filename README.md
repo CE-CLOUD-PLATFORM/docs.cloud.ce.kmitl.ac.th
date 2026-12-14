@@ -86,7 +86,8 @@ npm run astro -- dev stop
 │   │   └── custom.css      # Starlight theme customization
 │   └── content.config.ts   # Starlight content collection schema
 ├── astro.config.mjs        # Astro & Starlight configuration
-└── package.json
+├── package.json
+└── wrangler.jsonc          # Cloudflare Workers static assets configuration
 ```
 
 ---
