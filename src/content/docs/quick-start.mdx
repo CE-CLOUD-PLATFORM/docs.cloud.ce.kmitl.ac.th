@@ -1,0 +1,207 @@
+---
+title: Quick Start
+description: Get started with CE Cloud Platform — sign in, launch your first Virtual Machine, access the VNC Console, and configure SSH access.
+---
+
+import { Steps, CardGrid, LinkCard } from '@astrojs/starlight/components';
+import IconCard from '../../components/IconCard.astro';
+
+**CE Cloud Platform** is a self-service Infrastructure-as-a-Service (IaaS) platform for students and faculty of the Department of Computer Engineering. You can provision and manage your own virtual machines, networks, and cloud resources directly from the web console at [cloud.ce.kmitl.ac.th](https://cloud.ce.kmitl.ac.th).
+
+This guide walks you through launching and connecting to your first **Debian 12** Virtual Machine Instance.
+
+<div class="ce-video-embed">
+  <iframe
+    src="https://www.youtube.com/embed/tmFmajlJ4Sg?si=INoxe-lvXYy-mJRx"
+    title="CE Cloud Platform Quick Start"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen
+  ></iframe>
+</div>
+
+---
+
+## 1. Sign In & Navigate the Dashboard
+
+<Steps>
+1. Open [cloud.ce.kmitl.ac.th](https://cloud.ce.kmitl.ac.th) in your browser.
+2. Select your **Domain**. A Domain organizes users and resources by group—typically a course name, research lab, or another identifier assigned by the administrator.
+3. Sign in with your **CE Account**'s username and password or the **CE Single Sign-On (SSO)** service.
+</Steps>
+
+![CE Cloud Platform login page](../../assets/quick-start/sign-in.png)
+
+Once signed in, you will land on the **Dashboard**, which summarizes resource usage within your selected Domain. Resource limits are divided into two scopes:
+
+<CardGrid>
+  <IconCard title="Account Quota" icon="user">
+    Resources and limits assigned to your individual account. Switch to **Default view** in the top navigation bar to manage your personal resources.
+  </IconCard>
+  <IconCard title="Project Quota" icon="users">
+    Resources and limits shared by a **Project**—a student group within a course. Switch to **Project view** to collaborate and share CPU, memory, and storage quota with your group.
+  </IconCard>
+</CardGrid>
+
+![CE Cloud Platform dashboard](../../assets/quick-start/dashboard.png)
+
+Use the left sidebar menu to browse CE Cloud Platform services, or press <kbd>Ctrl+K</kbd> or <kbd>/</kbd> from anywhere in the console to quickly search for a feature or resource.
+
+
+---
+
+## 2. Launch Your First Virtual Machine
+
+To create a new Virtual Machine, click **Create** in the top navigation bar and select **Instance**. This opens the Virtual Machine creation wizard.
+
+![Create Instance menu](../../assets/quick-start/create-instance-button.png)
+
+### Step 1: Select a Zone and OS Image
+
+1. Choose a **Zone** where your Virtual Machine will be deployed. Currently, CE Cloud Platform only has one zone, `th-kmitl1-a`.
+2. Choose an operating system image:
+   - **Template** *(Recommended)* — A pre-installed OS image ready to boot immediately, and the fastest way to get started. For this quick start, select the **Debian 12** Template.
+   - **ISO** — A standard installation disc image if you want to install and partition the operating system manually.
+
+![Select Zone and Debian 12 Template](../../assets/quick-start/template-select.png)
+
+### Step 2: Choose a Compute Offering
+
+Select a **Compute Offering** to determine the hardware size (vCPU and memory) of your Virtual Machine. Offerings are grouped into three series by workload profile:
+
+| Series / Tag | Type | Description |
+| :--- | :--- | :--- |
+| **`n` series** | General Purpose | Balanced CPU and memory (e.g., `n1.nano` to `n1.large`), ideal for general workloads and getting started. |
+| **`c` series** | Compute Optimized | Higher CPU-to-memory ratio (e.g., `c1.medium` to `c1.xlarge`), suited for CPU-intensive workloads. |
+| **`m` series** | Memory Optimized | Higher memory-to-CPU ratio (e.g., `m1.medium`, `m1.large`), suited for memory-heavy workloads such as databases or in-memory services. |
+| **`(HA)`** | High Availability | Automatically restarts the Virtual Machine on another healthy host if the underlying physical host fails. |
+
+:::tip[Check Your Quota]
+Make sure you have enough available **CPU Cores**, **Memory**, and **Storage** quota before launching. If your selected Compute Offering exceeds your remaining quota, instance creation will fail.
+:::
+
+![Select Compute Offering](../../assets/quick-start/compute-offering.png)
+
+### Step 3: Create a Virtual Network
+
+Every Virtual Machine needs a virtual network. CE Cloud Platform supports two network types:
+
+<CardGrid>
+  <IconCard title="Isolated Network" icon="network">
+    A simple, single-subnet private network with its own virtual router and public IP. Ideal for getting started with your first VM.
+  </IconCard>
+  <IconCard title="VPC Network" icon="vpc">
+    A Virtual Private Cloud designed for more advanced multi-tier network topologies.
+  </IconCard>
+</CardGrid>
+
+To create an **Isolated Network** for this guide:
+
+<Steps>
+1. Click **Create new network** and enter a name for your network.
+2. Optionally configure a custom **Network ID**, **Subnet Mask**, **Gateway IP Address**, and **DNS Server**. If you leave these fields blank, the platform automatically creates a default `10.1.1.0/24` subnet.
+3. Optionally assign a specific private **IP Address** for your Virtual Machine within this network. If left blank, an IP address is assigned automatically.
+</Steps>
+
+![Create Isolated Network](../../assets/quick-start/isolated-network.png)
+
+### Step 4: Add an SSH Public Key
+
+In the SSH key section, attach a **Public Key** to your Virtual Machine for key-based SSH authentication:
+
+- **Import from GitHub** — Import your public SSH key directly from your GitHub profile without uploading files manually.
+- **Manual Upload** — Generate an SSH key pair on your computer and add the public key to CE Cloud Platform manually.
+
+<div class="ce-media-center">
+
+![Add SSH Public Key](../../assets/quick-start/ssh-key.png)
+
+</div>
+
+### Step 5: Name, Review, and Launch
+
+<Steps>
+1. Enter a **Name** for your Virtual Machine.
+2. Review your selected Zone, Template, Compute Offering, and Network in the summary panel on the right.
+3. Click **Launch Instance** to provision the Virtual Machine.
+</Steps>
+
+![Review configuration and launch instance](../../assets/quick-start/review-launch.png)
+
+---
+
+## 3. Access Your VM via VNC Console
+
+When the Virtual Machine finishes launching, Templates that support **Password Injection** will display an auto-generated login password.
+
+:::caution[Save Your Password]
+Copy and store the generated password right away before closing the dialog, as you will need it to sign in via the console.
+:::
+
+To open an interactive browser console to your instance, go to your Virtual Machine's detail page and click **View console**. The **VNC Console** gives you direct screen and keyboard access—especially helpful for initial troubleshooting or whenever your VM is not yet reachable over the network.
+
+![Password Injection and View console button](../../assets/quick-start/access-vnc.png)
+
+:::note[Default Username & Virtual Clipboard]
+- **Default Username**: Each OS Template has its own default username (which you can look up online for other distributions). For the **Debian 12** Template used in this guide, sign in with the username `debian`.
+- **Pasting Passwords**: Use the **Virtual Clipboard** tool in the VNC Console to paste the password you copied instead of typing it manually.
+:::
+
+![VNC Console and Virtual Clipboard](../../assets/quick-start/clipboard.png)
+
+---
+
+## 4. Configure SSH Access
+
+For everyday work, connecting over **SSH** is much faster and more convenient than using the VNC Console. Because your Virtual Machine sits on a private Isolated Network behind a shared Public IP, enabling SSH requires two steps:
+
+1. **Port Forwarding** — Maps an external port on the network's Public IP to port `22` (SSH) on your Virtual Machine.
+2. **Firewall Rule** — Explicitly allows incoming traffic on that external port.
+
+### Step 1: Set Up Port Forwarding
+
+<Steps>
+1. In the left sidebar, go to **Network** → **Guest Network** and select the **Isolated Network** you created.
+2. Open the **Public IP Addresses** tab to view the IP address assigned to your network, then click the IP address you want to configure.
+
+   ![Isolated Network Public IP Addresses](../../assets/quick-start/port-forward-1.png)
+
+3. Open the **Port Forwarding** tab and enter the rule details:
+   - **Private Port**: `22` (the default SSH port on your VM)
+   - **Public Port**: Your chosen external port (for example, `2200`)
+   - **Protocol**: `TCP`
+4. Click **Add**, then select your target Virtual Machine from the list.
+</Steps>
+
+![Configure Port Forwarding rule](../../assets/quick-start/port-forward-2.png)
+
+### Step 2: Allow Traffic in Firewall Rules
+
+<Steps>
+1. On the same Public IP Address page, switch to the **Firewall** tab.
+2. Add an inbound rule matching the Public Port you configured:
+   - **Source IP Address**: *(Optional)* Enter specific IP addresses/CIDRs to restrict who can connect, or leave blank to allow connections from any IP address.
+   - **Protocol**: `TCP`
+   - **Start Port**: `2200` (or whichever Public Port you chose in Step 1)
+3. Click **Add** to apply the rule.
+</Steps>
+
+![Configure Firewall rule](../../assets/quick-start/firewall-rule-1.png)
+
+### Step 3: Connect via VPN and SSH
+
+<Steps>
+1. Connect to the department **[VPN](/vpn/)** from your computer.
+2. Open your terminal and connect to your Virtual Machine over SSH using the Public IP, your chosen Public Port, and the Template's default username:
+
+   ```sh
+   ssh -p 2200 debian@<PUBLIC_IP>
+   ```
+
+   Replace `<PUBLIC_IP>` with your Isolated Network's Public IP address (and adjust the port or username if you chose different values).
+</Steps>
+
+<LinkCard
+  title="VPN Setup Guide"
+  description="Learn how to connect to the CE department VPN before accessing your Virtual Machine over SSH."
+  href="/vpn/"
+/>

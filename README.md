@@ -72,6 +72,7 @@ npm run astro -- dev stop
 │   ├── assets/             # Optimized brand SVGs & documentation images
 │   ├── components/
 │   │   ├── Head.astro      # Dynamic per-page Open Graph / Twitter meta tags
+│   │   ├── IconCard.astro  # Starlight-compatible card with custom SVG icons (e.g., user)
 │   │   └── ThemeToggle.astro
 │   ├── content/
 │   │   └── docs/           # Markdown & MDX documentation pages
