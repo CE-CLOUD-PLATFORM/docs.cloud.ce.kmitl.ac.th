@@ -315,6 +315,15 @@ html.theme-animating .pagination-links a {
     width: 15.5rem !important;
   }
 
+  [data-has-sidebar][data-has-toc] .right-sidebar {
+    width: 15.5rem !important;
+  }
+
+  [data-has-sidebar][data-has-toc] .right-sidebar-panel .sl-container {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
   [data-has-sidebar][data-has-toc] .main-pane {
     --sl-content-margin-inline: auto;
     width: calc(100% - 15.5rem) !important;
